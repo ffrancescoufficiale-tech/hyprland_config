@@ -16,8 +16,7 @@ This repo uses [GNU Stow](https://www.gnu.org/software/stow/) for symlink manage
 - `appearance/`: Wallust configs, color templates, and wallpaper-switching scripts.
 - `terminals/`: Configurations for Kitty, Alacritty, and Starship.
 - `dev/`: Development tool settings (VS Code, Arduino IDE, etc.).
-- `shell/`: Shell-specific configs like `.zshrc`.
-- `tools/`: Security and utility tools (Wireshark, Neofetch, OBS).
+- `zsh/` : zsh shell .zshrc
 
 ## 🛠️ Installation
 To deploy these configurations on a new system:
