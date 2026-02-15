@@ -1,0 +1,1 @@
+2026-01-27 16:46:44.362 [error] Failed to set sticky bit on /tmp/francesco-code-zsh: Error: ENOENT: no such file or directory, chmod '/tmp/francesco-code-zsh'

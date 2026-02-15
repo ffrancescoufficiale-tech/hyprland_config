@@ -1,0 +1,72 @@
+2026-02-10 20:09:45.652 [info] Started local extension host with pid 8808.
+2026-02-10 20:09:45.953 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-10 20:09:47.617 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-10 20:09:49.309 [error] [Extension Host] (node:8808) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-10 20:09:50.875 [info] [perf] Render performance baseline is 13ms
+2026-02-10 20:09:57.921 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:09:59.054 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:09:59.321 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:10:00.104 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:10:00.405 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:10:02.638 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:10:03.455 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:10:03.772 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:10:15.454 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:10:16.737 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:10:17.537 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:10:18.655 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:10:49.740 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:10:52.481 [info] Auto updating outdated extensions. ms-vscode.cpptools
+2026-02-10 20:11:07.363 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:12:17.692 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:12:26.189 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:13:01.022 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:13:02.125 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:13:03.863 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:13:12.824 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:13:20.857 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:13:25.406 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:13:26.544 [error] net::ERR_CONNECTION_RESET: Error: net::ERR_CONNECTION_RESET
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/utility_init:2:10725)
+    at SimpleURLLoaderWrapper.emit (node:events:519:28)
+2026-02-10 20:13:43.610 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:13:45.071 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:14:04.735 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:14:07.027 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:14:41.673 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:14:42.673 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:14:51.622 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:14:53.192 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:14:53.839 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:14:54.340 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:14:55.090 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:14:55.306 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:14:56.072 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:14:56.969 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:14:57.756 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:14:58.123 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:14:58.522 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:15:37.318 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:16:37.488 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:16:38.916 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:18:17.691 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:18:18.124 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:18:18.708 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:18:19.414 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:18:20.740 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:18:22.444 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:18:27.272 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:18:31.761 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:18:35.096 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-10 20:18:37.004 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:18:40.758 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:20:29.441 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:21:11.733 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:21:12.008 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:21:13.041 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:21:13.442 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:21:13.675 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:21:14.326 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:21:14.534 [warning] [LM] No provider registered for vendor copilot
+2026-02-10 20:24:01.017 [warning] [LM] No provider registered for vendor copilot

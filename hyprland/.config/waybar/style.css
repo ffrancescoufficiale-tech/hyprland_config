@@ -1,0 +1,132 @@
+/* =============================================================================
+   1. STILE GENERALE DELLA BARRA
+   ============================================================================= */
+window#waybar {
+    background: transparent; /* Rende la base della barra invisibile */
+    border: none;
+}
+
+/* Rendi trasparenti anche le aree che raggruppano i moduli */
+.modules-left, .modules-center, .modules-right {
+    background: transparent;
+}
+#workspaces {
+    background-color: transparent; /* Togliamo lo sfondo a pillola */
+    margin: 2px 5px;
+    padding: 0;
+}
+
+#workspaces button {
+    padding: 0 15px;
+    color: #ffffff;
+    background-color: rgba(30, 30, 46, 0.5); /* Sfondo scuro per ogni numero */
+    border-radius: 8px; /* Più squadrati o leggermente tondi */
+    margin-right: 5px; /* Spazio tra un numero e l'altro */
+    transition: all 0.3s ease; /* Effetto morbido al click */
+}
+
+#workspaces button.active {
+    color: #11111b;
+    background-color: #74c7ec; /* L'azzurro che avevi sulla CPU */
+    box-shadow: inset 0 -3px rgba(0, 0, 0, 0.2); /* Effetto profondità */
+}
+
+#workspaces button:hover {
+    background-color: rgba(116, 199, 236, 0.2);
+    color: #74c7ec;
+}
+
+/* =============================================================================
+   2. SINISTRA: WORKSPACES (ICONE)
+   =============================================================================
+*/ 
+#workspaces {
+    background: rgba(30, 30, 46, 0.5);
+    margin: 5px;
+    border-radius: 12px;
+}
+
+#workspaces button {
+    padding: 0 10px;
+    color: #ffffff;
+    background: transparent;
+    border-radius: 8px;
+}
+
+#workspaces button.active {
+    background-color: #74c7ec; /* L'azzurro della CPU */
+    color: #11111b;
+    border-radius: 8px;
+}
+
+#workspaces button:hover {
+    background-color: rgba(116, 199, 236, 0.2);
+}
+
+/* =============================================================================
+   3. CENTRO: TITOLO FINESTRA (L'OCCHIO)
+   ============================================================================= */
+#window {
+    background: rgba(30, 30, 46, 0.5);
+    padding: 0 15px;
+    border-radius: 12px;
+    margin: 5px;
+}
+
+/* =============================================================================
+   4. DESTRA: PILLOLE (INHIBITOR, AUDIO, CPU...)
+   ============================================================================= */
+
+/* Questa regola crea lo spazio tra le pillole e impedisce che si coprano */
+#idle_inhibitor, #pulseaudio, #network, #cpu, #memory, #clock, #tray {
+    background: rgba(30, 30, 46, 0.5);
+    padding: 0 12px;
+    margin: 5px 4px; /* <--- QUESTO DISTANZIA L'OCCHIO DALL'AUDIO */
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+#workspaces, #idle_inhibitor, #pulseaudio, #cpu, #clock {
+    background-color: rgba(30, 30, 46, 0.7); /* Grigio scuro semitrasparente */
+    margin: 5px 4px;
+    padding: 0 10px;
+    border-radius: 12px;
+}
+/* Colore OCCHIO (Inhibitor) */
+#idle_inhibitor {
+    color: #f9e2af; /* Giallo */
+}
+
+#idle_inhibitor.activated {
+    color: #fab387; /* Arancione */
+}
+
+/* Colore AUDIO */
+#pulseaudio {
+    color: #fab387;
+}
+
+/* Colore CPU */
+#cpu {
+    color: #74c7ec;
+}
+
+/* Colore RETE (Verde) */
+#network {
+    color: #a6e3a1;
+}
+#tray {
+    background-color: rgba(30, 30, 46, 0.5); /* Sfondo scuro semitrasparente */
+    margin: 5px 4px;
+    padding: 0 10px;
+    border-radius: 12px;
+    /* Rimuoviamo il bordo rosso */
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+    background-color: #eb4d4b;
+}

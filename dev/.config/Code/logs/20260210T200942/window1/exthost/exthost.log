@@ -1,0 +1,99 @@
+2026-02-10 20:09:48.831 [info] Extension host with pid 8808 started
+2026-02-10 20:09:48.831 [info] Skipping acquiring lock for /home/francesco/.config/Code/User/workspaceStorage/f85ef4a8d68ed0418598c7f94dc0bb97.
+2026-02-10 20:09:48.839 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-02-10 20:09:48.889 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-02-10 20:09:49.046 [info] ExtensionService#_doActivateExtension llvm-vs-code-extensions.vscode-clangd, startup: false, activationEvent: 'onLanguage:cpp'
+2026-02-10 20:09:49.309 [info] ExtensionService#_doActivateExtension ms-vscode.cpptools, startup: false, activationEvent: 'onLanguage:cpp'
+2026-02-10 20:09:49.841 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-02-10 20:09:50.327 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-02-10 20:09:50.600 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-02-10 20:09:52.646 [info] Eager extensions activated
+2026-02-10 20:09:52.664 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-02-10 20:09:52.846 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-02-10 20:09:53.035 [info] ExtensionService#_doActivateExtension ms-vscode-remote.remote-containers, startup: false, activationEvent: 'onStartupFinished'
+2026-02-10 20:10:02.858 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:10:02.858 [error] {"a":true,"b":null}
+2026-02-10 20:10:02.858 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:10:02.858 [error] {"a":true,"b":null}
+2026-02-10 20:10:02.858 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:10:02.858 [error] {"a":true,"b":null}
+2026-02-10 20:10:02.858 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:10:02.858 [error] {"a":true,"b":null}
+2026-02-10 20:10:02.859 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:10:02.859 [error] {"a":true,"b":null}
+2026-02-10 20:10:02.859 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:10:02.859 [error] {"a":true,"b":null}
+2026-02-10 20:10:02.859 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:10:02.859 [error] {"a":true,"b":null}
+2026-02-10 20:10:02.860 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:10:02.860 [error] {"a":true,"b":null}
+2026-02-10 20:10:02.860 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:10:02.860 [error] {"a":true,"b":null}
+2026-02-10 20:10:02.860 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:10:02.860 [error] {"a":true,"b":null}
+2026-02-10 20:10:02.860 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:10:02.860 [error] {"a":true,"b":null}
+2026-02-10 20:10:02.860 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:10:02.860 [error] {"a":true,"b":null}
+2026-02-10 20:10:49.739 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:10:49.739 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":925}]}}
+2026-02-10 20:11:07.362 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:11:07.362 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":1377}]}}
+2026-02-10 20:12:17.691 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:12:17.691 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":2765}]}}
+2026-02-10 20:12:26.188 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:12:26.188 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":2899}]}}
+2026-02-10 20:13:01.022 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:13:01.022 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":3443}]}}
+2026-02-10 20:13:01.429 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:13:01.429 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":3450}]}}
+2026-02-10 20:13:02.125 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:13:02.125 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":3459}]}}
+2026-02-10 20:13:02.621 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:13:02.621 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":3466}]}}
+2026-02-10 20:13:03.862 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:13:03.862 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":3484}]}}
+2026-02-10 20:13:12.824 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:13:12.824 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":3683}]}}
+2026-02-10 20:13:20.857 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:13:20.857 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":3906}]}}
+2026-02-10 20:13:25.406 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:13:25.406 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":4019}]}}
+2026-02-10 20:13:43.609 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:13:43.609 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":4588}]}}
+2026-02-10 20:13:44.609 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:13:44.609 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":4613}]}}
+2026-02-10 20:13:45.071 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:13:45.071 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":4644}]}}
+2026-02-10 20:14:04.735 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:14:04.735 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":4917}]}}
+2026-02-10 20:14:07.026 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:14:07.026 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":5005}]}}
+2026-02-10 20:14:41.672 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:14:41.672 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":5557}]}}
+2026-02-10 20:14:42.673 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:14:42.673 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":5564}]}}
+2026-02-10 20:15:37.318 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:15:37.318 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":6729}]}}
+2026-02-10 20:15:38.083 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:15:38.083 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":6747}]}}
+2026-02-10 20:15:44.991 [info] ExtensionService#_doActivateExtension vscode.debug-server-ready, startup: false, activationEvent: 'onDebugResolve'
+2026-02-10 20:15:46.686 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-02-10 20:16:29.826 [warning] ms-vscode.cpptools - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract.function'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2026-02-10 20:16:42.891 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2026-02-10 20:18:11.837 [warning] ms-vscode.cpptools - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract.function'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2026-02-10 20:18:13.751 [warning] ms-vscode.cpptools - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract.function'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2026-02-10 20:18:24.217 [warning] ms-vscode.cpptools - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract.function'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2026-02-10 20:18:24.339 [warning] ms-vscode.cpptools - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract.function'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2026-02-10 20:18:24.413 [warning] ms-vscode.cpptools - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract.function'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2026-02-10 20:18:25.218 [warning] ms-vscode.cpptools - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract.function'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2026-02-10 20:18:27.272 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:18:27.272 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":7587}]}}
+2026-02-10 20:18:31.761 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:18:31.761 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":7783}]}}
+2026-02-10 20:18:35.096 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:18:35.096 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":7903}]}}
+2026-02-10 20:18:35.096 [warning] ms-vscode.cpptools - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract.function'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2026-02-10 20:18:36.064 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-10 20:18:36.064 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":7939}]}}
+2026-02-10 20:18:36.071 [warning] ms-vscode.cpptools - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.extract.function'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.

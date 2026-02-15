@@ -1,0 +1,10 @@
+2026-01-27 16:46:42.642 [info] Started local extension host with pid 1373.
+2026-01-27 16:46:43.176 [info] MCP Registry configured: https://api.mcp.github.com
+2026-01-27 16:46:43.240 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-01-27 16:46:45.521 [warning] Failed to fetch chat participant registry Offline
+2026-01-27 16:46:45.944 [info] [perf] Render performance baseline is 13ms
+2026-01-27 16:46:46.800 [error] [Extension Host] (node:1373) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-01-27 16:49:03.853 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-27 16:51:45.524 [warning] Failed to fetch chat participant registry Offline
+2026-01-27 17:47:11.897 [info] Auto updating outdated extensions. ms-vscode.cmake-tools

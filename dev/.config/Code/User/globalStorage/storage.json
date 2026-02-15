@@ -1,0 +1,92 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "d739c88fbb6b9d38bdbc07495f2c532ef01aa26a30fb8a7d6a9c19dfbe1f3d06",
+    "telemetry.devDeviceId": "157293a7-e1d6-44a9-a27b-8a6e9abac55d",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/francesco/Documents/Cpp"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/francesco/Documents/CodiciCpp": "__default__profile__",
+            "file:///home/francesco/Documents/codingCPP": "__default__profile__",
+            "file:///home/francesco/Documents/Cpp": "__default__profile__",
+            "file:///home/francesco/Documents/CppCodingSchool": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#1f1f1f",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#1f1f1f",
+            "editorBackground": "#1f1f1f",
+            "titleBarBackground": "#181818",
+            "titleBarBorder": "#2b2b2b",
+            "activityBarBackground": "#181818",
+            "activityBarBorder": "#2b2b2b",
+            "sideBarBackground": "#181818",
+            "sideBarBorder": "#2b2b2b",
+            "statusBarBackground": "#181818",
+            "statusBarBorder": "#2b2b2b",
+            "statusBarNoFolderBackground": "#1f1f1f"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 217,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/francesco/Documents/Cpp",
+            "backupPath": "/home/francesco/.config/Code/Backups/349e14f7261f7ce4672057603e04aa2e",
+            "uiState": {
+                "mode": 0,
+                "x": 0,
+                "y": 0,
+                "width": 630,
+                "height": 683
+            }
+        },
+        "openedWindows": []
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 217,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "286a6c9e73410b40ee79fbe1861cf881": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "f9035677477f1f306afeab9d49c013be": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "f85ef4a8d68ed0418598c7f94dc0bb97": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "e9a029d16619123c6c1b4dd6e87d57bc": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    }
+}

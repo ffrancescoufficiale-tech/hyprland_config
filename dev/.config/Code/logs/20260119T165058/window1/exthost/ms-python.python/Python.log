@@ -1,0 +1,8 @@
+2026-01-19 16:51:13.893 [info] Native locator: Refresh started
+2026-01-19 16:51:14.157 [info] Native locator: Refresh started
+2026-01-19 16:51:14.931 [info] > pyenv which python
+2026-01-19 16:51:14.931 [info] cwd: .
+2026-01-19 16:51:14.971 [info] Python interpreter path: /sbin/python
+2026-01-19 16:51:14.991 [info] CreateEnv Trigger - Workspace not found for /home/francesco/Documents/astropi/main.py
+2026-01-19 16:51:17.056 [info] Starting Pylance language server.
+2026-01-19 16:51:18.519 [info] Native locator: Refresh finished in 4651 ms

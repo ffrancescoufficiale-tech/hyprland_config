@@ -1,0 +1,28 @@
+2026-02-09 19:31:27.372 [info] Getting Manifest... ms-azuretools.vscode-containers
+2026-02-09 19:31:27.372 [info] Getting Manifest... ms-vscode-remote.remote-containers
+2026-02-09 19:31:27.373 [info] Getting Manifest... ms-vscode.cmake-tools
+2026-02-09 19:31:27.373 [info] Getting Manifest... ms-vscode.cpptools
+2026-02-09 19:31:28.162 [info] Installing extension: ms-vscode-remote.remote-containers {"productVersion":{"version":"1.108.0","date":"2026-01-08T13:53:10.781Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/francesco/.vscode/extensions/extensions.json","path":"/home/francesco/.vscode/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-02-09 19:31:28.276 [info] Installing extension: ms-azuretools.vscode-containers {"productVersion":{"version":"1.108.0","date":"2026-01-08T13:53:10.781Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/francesco/.vscode/extensions/extensions.json","path":"/home/francesco/.vscode/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-02-09 19:31:28.453 [info] Installing extension: ms-vscode.cmake-tools {"productVersion":{"version":"1.108.0","date":"2026-01-08T13:53:10.781Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/francesco/.vscode/extensions/extensions.json","path":"/home/francesco/.vscode/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-02-09 19:31:28.559 [info] Installing extension: ms-vscode.cpptools {"productVersion":{"version":"1.108.0","date":"2026-01-08T13:53:10.781Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/francesco/.vscode/extensions/extensions.json","path":"/home/francesco/.vscode/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-02-09 19:32:04.473 [info] Extension signature verification result for ms-vscode-remote.remote-containers: Success. Internal Code: 0. Executed: true. Duration: 7706ms.
+2026-02-09 19:32:04.484 [info] Extension signature verification result for ms-azuretools.vscode-containers: Success. Internal Code: 0. Executed: true. Duration: 5995ms.
+2026-02-09 19:32:04.528 [info] Extracted extension to file:///home/francesco/.vscode/extensions/ms-azuretools.vscode-containers-2.4.1: ms-azuretools.vscode-containers
+2026-02-09 19:32:04.550 [info] Extracted extension to file:///home/francesco/.vscode/extensions/ms-vscode-remote.remote-containers-0.442.0: ms-vscode-remote.remote-containers
+2026-02-09 19:32:04.607 [info] Renamed to /home/francesco/.vscode/extensions/ms-azuretools.vscode-containers-2.4.1
+2026-02-09 19:32:04.646 [info] Renamed to /home/francesco/.vscode/extensions/ms-vscode-remote.remote-containers-0.442.0
+2026-02-09 19:32:04.676 [info] Marked extension as removed ms-azuretools.vscode-containers-2.4.0
+2026-02-09 19:32:04.684 [info] Extension installed successfully: ms-azuretools.vscode-containers vscode-userdata:/home/francesco/.vscode/extensions/extensions.json
+2026-02-09 19:32:04.756 [info] Extension installed successfully: ms-vscode-remote.remote-containers vscode-userdata:/home/francesco/.vscode/extensions/extensions.json
+2026-02-09 19:32:04.756 [info] Marked extension as removed ms-vscode-remote.remote-containers-0.437.0
+2026-02-09 19:32:42.352 [info] Extension signature verification result for ms-vscode.cmake-tools: Success. Internal Code: 0. Executed: true. Duration: 333ms.
+2026-02-09 19:32:42.494 [info] Extracted extension to file:///home/francesco/.vscode/extensions/ms-vscode.cmake-tools-1.22.27: ms-vscode.cmake-tools
+2026-02-09 19:32:42.599 [info] Renamed to /home/francesco/.vscode/extensions/ms-vscode.cmake-tools-1.22.27
+2026-02-09 19:32:42.654 [info] Marked extension as removed ms-vscode.cmake-tools-1.22.26
+2026-02-09 19:32:42.657 [info] Extension installed successfully: ms-vscode.cmake-tools vscode-userdata:/home/francesco/.vscode/extensions/extensions.json
+2026-02-09 19:39:04.429 [info] Extension signature verification result for ms-vscode.cpptools: Success. Internal Code: 0. Executed: true. Duration: 448ms.
+2026-02-09 19:39:05.626 [info] Extracted extension to file:///home/francesco/.vscode/extensions/ms-vscode.cpptools-1.30.4-linux-x64: ms-vscode.cpptools
+2026-02-09 19:39:05.728 [info] Renamed to /home/francesco/.vscode/extensions/ms-vscode.cpptools-1.30.4-linux-x64
+2026-02-09 19:39:05.788 [info] Marked extension as removed ms-vscode.cpptools-1.29.3-linux-x64
+2026-02-09 19:39:05.791 [info] Extension installed successfully: ms-vscode.cpptools vscode-userdata:/home/francesco/.vscode/extensions/extensions.json

@@ -1,0 +1,37 @@
+2026-01-26 17:11:34.528 [info] Starting Python Locator /home/francesco/.vscode/extensions/ms-python.python-2026.0.0-linux-x64/python-env-tools/bin/pet server
+2026-01-26 17:11:35.725 [info] Discovered env: /usr/bin/python
+2026-01-26 17:11:35.726 [info] Env ("/usr/sbin/python") in Path resolved as ResolvedPythonEnv { executable: "/usr/sbin/python", prefix: "/usr", version: "3.13.7.final.0", is64_bit: true, symlinks: Some(["/usr/sbin/python"]) } and reported as Some(GlobalPaths)
+2026-01-26 17:11:35.726 [info] Discovered env: /usr/sbin/python
+2026-01-26 17:11:35.726 [info] Discovered env: /bin/python
+2026-01-26 17:11:35.726 [info] Env ("/usr/sbin/python3") in Path resolved as ResolvedPythonEnv { executable: "/usr/sbin/python3", prefix: "/usr", version: "3.13.7.final.0", is64_bit: true, symlinks: Some(["/usr/sbin/python3"]) } and reported as Some(GlobalPaths)
+2026-01-26 17:11:35.726 [info] Discovered env: /usr/sbin/python3
+2026-01-26 17:11:35.726 [info] Env ("/sbin/python") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python", prefix: "/usr", version: "3.13.7.final.0", is64_bit: true, symlinks: Some(["/sbin/python"]) } and reported as Some(GlobalPaths)
+2026-01-26 17:11:35.726 [info] Discovered env: /sbin/python
+2026-01-26 17:11:35.727 [info] Env ("/usr/sbin/python3.14") in Path resolved as ResolvedPythonEnv { executable: "/usr/sbin/python3.14", prefix: "/usr", version: "3.14.2.final.0", is64_bit: true, symlinks: Some(["/usr/sbin/python3.14"]) } and reported as Some(GlobalPaths)
+2026-01-26 17:11:35.727 [info] Discovered env: /usr/sbin/python3.14
+2026-01-26 17:11:35.727 [info] Env ("/sbin/python") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python", prefix: "/usr", version: "3.13.7.final.0", is64_bit: true, symlinks: Some(["/sbin/python"]) } and reported as Some(GlobalPaths)
+2026-01-26 17:11:35.727 [info] Resolved Python Environment /sbin/python
+2026-01-26 17:11:36.042 [info] Env ("/sbin/python3") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python3", prefix: "/usr", version: "3.13.7.final.0", is64_bit: true, symlinks: Some(["/sbin/python3"]) } and reported as Some(GlobalPaths)
+2026-01-26 17:11:36.042 [info] Discovered env: /sbin/python3
+2026-01-26 17:11:36.042 [info] Env ("/sbin/python3.14") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python3.14", prefix: "/usr", version: "3.14.2.final.0", is64_bit: true, symlinks: Some(["/sbin/python3.14"]) } and reported as Some(GlobalPaths)
+2026-01-26 17:11:36.042 [info] Discovered env: /sbin/python3.14
+2026-01-26 17:11:58.409 [info] Locator Conda took 25.701599015s
+2026-01-26 17:11:58.409 [info] Locator Homebrew took 85.341µs
+2026-01-26 17:11:58.409 [info] Locator LinuxGlobal took 1.123772359s
+2026-01-26 17:11:58.409 [info] Locator PipEnv took 63.034µs
+2026-01-26 17:11:58.409 [info] Locator Pixi took 73.416µs
+2026-01-26 17:11:58.409 [info] Locator Poetry took 499.084µs
+2026-01-26 17:11:58.409 [info] Locator PyEnv took 90.969249ms
+2026-01-26 17:11:58.409 [info] Locator Uv took 54.867µs
+2026-01-26 17:11:58.409 [info] Locator Venv took 19.431µs
+2026-01-26 17:11:58.409 [info] Locator VirtualEnv took 89.231µs
+2026-01-26 17:11:58.409 [info] Locator VirtualEnvWrapper took 42.35µs
+2026-01-26 17:11:58.409 [info] Locator GlobalVirtualEnvs took 236.895µs
+2026-01-26 17:11:58.409 [info] Locator Locators took 25.701699359s
+2026-01-26 17:11:58.409 [info] Locator Path took 2.271361061s
+2026-01-26 17:11:58.410 [info] Locator Workspaces took 772.537µs
+2026-01-26 17:11:58.410 [info] Refresh completed in 25701ms
+2026-01-26 17:46:18.945 [info] Env ("/sbin/python") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python", prefix: "/usr", version: "3.13.7.final.0", is64_bit: true, symlinks: Some(["/sbin/python"]) } and reported as Some(GlobalPaths)
+2026-01-26 17:46:18.946 [info] Resolved Python Environment /sbin/python
+2026-01-26 17:46:49.298 [info] Env ("/sbin/python") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python", prefix: "/usr", version: "3.13.7.final.0", is64_bit: true, symlinks: Some(["/sbin/python"]) } and reported as Some(GlobalPaths)
+2026-01-26 17:46:49.298 [info] Resolved Python Environment /sbin/python

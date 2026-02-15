@@ -1,0 +1,102 @@
+I[16:32:59.527] clangd version 21.1.6
+I[16:32:59.527] Features: linux
+I[16:32:59.527] PID: 45546
+I[16:32:59.527] Working directory: /home/francesco/Documents/codingCPP
+I[16:32:59.527] argv[0]: /usr/bin/clangd
+I[16:32:59.527] Starting LSP over stdin/stdout
+I[16:32:59.527] <-- initialize(0)
+I[16:32:59.528] --> reply:initialize(0) 0 ms
+I[16:32:59.529] <-- initialized
+I[16:32:59.533] <-- textDocument/didOpen
+I[16:32:59.533] Failed to find compilation database for /home/francesco/Documents/Cpp/bambinoex.cpp
+I[16:32:59.533] ASTWorker building file /home/francesco/Documents/Cpp/bambinoex.cpp version 1 with command clangd fallback
+[/home/francesco/Documents/Cpp]
+/usr/bin/clang -resource-dir=/usr/lib/clang/21 -- /home/francesco/Documents/Cpp/bambinoex.cpp
+I[16:32:59.534] --> textDocument/clangd.fileStatus
+I[16:32:59.597] <-- textDocument/codeAction(1)
+I[16:32:59.597] <-- textDocument/documentLink(2)
+I[16:32:59.597] <-- textDocument/inlayHint(3)
+I[16:32:59.597] <-- $/cancelRequest
+I[16:32:59.597] <-- textDocument/codeAction(4)
+I[16:32:59.597] <-- $/cancelRequest
+I[16:32:59.597] <-- textDocument/codeAction(5)
+I[16:32:59.597] <-- $/setTrace
+I[16:32:59.597] unhandled notification $/setTrace
+I[16:32:59.686] Built preamble of size 4098224 for file /home/francesco/Documents/Cpp/bambinoex.cpp version 1 in 0.15 seconds
+I[16:32:59.686] --> workspace/semanticTokens/refresh(0)
+I[16:32:59.686] Indexing c++17 standard library in the context of /home/francesco/Documents/Cpp/bambinoex.cpp
+I[16:32:59.691] --> textDocument/publishDiagnostics
+I[16:32:59.691] --> textDocument/inactiveRegions
+I[16:32:59.691] --> reply:textDocument/codeAction(1) 93 ms, error: Task was cancelled.
+I[16:32:59.691] --> reply:textDocument/documentLink(2) 93 ms
+I[16:32:59.691] --> reply:textDocument/inlayHint(3) 93 ms
+I[16:32:59.691] --> reply:textDocument/codeAction(4) 93 ms, error: Task was cancelled.
+I[16:32:59.691] --> reply:textDocument/codeAction(5) 93 ms
+I[16:32:59.691] --> textDocument/clangd.fileStatus
+I[16:32:59.703] <-- $/setTrace
+I[16:32:59.703] unhandled notification $/setTrace
+I[16:32:59.707] <-- $/cancelRequest
+I[16:32:59.707] <-- textDocument/codeAction(6)
+I[16:32:59.707] --> reply:textDocument/codeAction(6) 0 ms
+I[16:32:59.707] --> textDocument/clangd.fileStatus
+I[16:32:59.720] <-- reply(0)
+I[16:32:59.720] <-- $/setTrace
+I[16:32:59.720] unhandled notification $/setTrace
+I[16:32:59.731] <-- textDocument/semanticTokens/full(7)
+I[16:32:59.731] --> reply:textDocument/semanticTokens/full(7) 0 ms
+I[16:32:59.731] --> textDocument/clangd.fileStatus
+[Error - 4:32:59 PM] Request textDocument/codeAction failed.
+[object Object]
+[Error - 4:32:59 PM] Request textDocument/codeAction failed.
+[object Object]
+I[16:32:59.805] <-- textDocument/codeAction(8)
+I[16:32:59.805] <-- textDocument/documentLink(9)
+I[16:32:59.806] --> reply:textDocument/codeAction(8) 0 ms
+I[16:32:59.806] --> reply:textDocument/documentLink(9) 0 ms
+I[16:32:59.806] --> textDocument/clangd.fileStatus
+I[16:32:59.840] <-- textDocument/codeAction(10)
+I[16:32:59.840] --> reply:textDocument/codeAction(10) 0 ms
+I[16:32:59.840] --> textDocument/clangd.fileStatus
+I[16:32:59.843] <-- textDocument/inlayHint(11)
+I[16:32:59.843] --> reply:textDocument/inlayHint(11) 0 ms
+I[16:32:59.843] --> textDocument/clangd.fileStatus
+I[16:32:59.962] <-- textDocument/documentLink(12)
+I[16:32:59.962] --> reply:textDocument/documentLink(12) 0 ms
+I[16:32:59.962] --> textDocument/clangd.fileStatus
+I[16:33:00.116] <-- textDocument/foldingRange(13)
+I[16:33:00.116] --> reply:textDocument/foldingRange(13) 0 ms
+I[16:33:00.125] <-- textDocument/foldingRange(14)
+I[16:33:00.125] --> reply:textDocument/foldingRange(14) 0 ms
+I[16:33:00.126] <-- textDocument/semanticTokens/full/delta(15)
+I[16:33:00.127] --> reply:textDocument/semanticTokens/full/delta(15) 0 ms
+I[16:33:00.127] --> textDocument/clangd.fileStatus
+I[16:33:00.309] Indexed c++17 standard library (incomplete due to errors): 14013 symbols, 11705 filtered
+I[16:33:00.553] <-- $/setTrace
+I[16:33:00.553] unhandled notification $/setTrace
+I[16:33:01.166] <-- $/setTrace
+I[16:33:01.166] unhandled notification $/setTrace
+I[16:33:01.168] <-- textDocument/codeAction(16)
+I[16:33:01.168] --> reply:textDocument/codeAction(16) 0 ms
+I[16:33:01.168] --> textDocument/clangd.fileStatus
+I[16:33:01.169] <-- textDocument/documentLink(17)
+I[16:33:01.169] --> reply:textDocument/documentLink(17) 0 ms
+I[16:33:01.169] --> textDocument/clangd.fileStatus
+I[16:33:01.238] <-- textDocument/documentSymbol(18)
+I[16:33:01.238] --> reply:textDocument/documentSymbol(18) 0 ms
+I[16:33:01.238] --> textDocument/clangd.fileStatus
+I[16:33:01.242] <-- textDocument/inlayHint(19)
+I[16:33:01.242] --> reply:textDocument/inlayHint(19) 0 ms
+I[16:33:01.242] --> textDocument/clangd.fileStatus
+I[16:33:05.105] <-- textDocument/foldingRange(20)
+I[16:33:05.105] --> reply:textDocument/foldingRange(20) 0 ms
+I[16:33:07.689] <-- textDocument/foldingRange(21)
+I[16:33:07.689] --> reply:textDocument/foldingRange(21) 0 ms
+I[16:33:10.268] <-- textDocument/inlayHint(22)
+I[16:33:10.268] --> reply:textDocument/inlayHint(22) 0 ms
+I[16:33:10.268] --> textDocument/clangd.fileStatus
+I[16:33:12.845] <-- textDocument/inlayHint(23)
+I[16:33:12.845] --> reply:textDocument/inlayHint(23) 0 ms
+I[16:33:12.845] --> textDocument/clangd.fileStatus
+I[16:33:19.965] <-- textDocument/inlayHint(24)
+I[16:33:19.965] --> reply:textDocument/inlayHint(24) 0 ms
+I[16:33:19.965] --> textDocument/clangd.fileStatus

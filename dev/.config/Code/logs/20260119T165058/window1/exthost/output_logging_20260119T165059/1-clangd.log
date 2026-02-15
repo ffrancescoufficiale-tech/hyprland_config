@@ -1,0 +1,80 @@
+I[16:50:59.392] clangd version 21.1.6
+I[16:50:59.392] Features: linux
+I[16:50:59.392] PID: 48589
+I[16:50:59.392] Working directory: /home/francesco/Documents/codingCPP
+I[16:50:59.392] argv[0]: /usr/bin/clangd
+I[16:50:59.392] Starting LSP over stdin/stdout
+I[16:50:59.392] <-- initialize(0)
+I[16:50:59.393] --> reply:initialize(0) 0 ms
+I[16:50:59.394] <-- initialized
+I[16:50:59.399] <-- textDocument/didOpen
+I[16:50:59.399] Failed to find compilation database for /home/francesco/Documents/codingCPP/ciao.cpp
+I[16:50:59.399] ASTWorker building file /home/francesco/Documents/codingCPP/ciao.cpp version 1 with command clangd fallback
+[/home/francesco/Documents/codingCPP]
+/usr/bin/clang -resource-dir=/usr/lib/clang/21 -- /home/francesco/Documents/codingCPP/ciao.cpp
+I[16:50:59.399] --> textDocument/clangd.fileStatus
+I[16:50:59.419] <-- textDocument/documentLink(1)
+I[16:50:59.419] <-- textDocument/inlayHint(2)
+I[16:50:59.511] <-- $/setTrace
+I[16:50:59.511] unhandled notification $/setTrace
+I[16:50:59.561] <-- $/cancelRequest
+I[16:50:59.563] Built preamble of size 4098212 for file /home/francesco/Documents/codingCPP/ciao.cpp version 1 in 0.16 seconds
+I[16:50:59.563] --> workspace/semanticTokens/refresh(0)
+I[16:50:59.563] Indexing c++17 standard library in the context of /home/francesco/Documents/codingCPP/ciao.cpp
+I[16:50:59.564] <-- textDocument/inlayHint(3)
+I[16:50:59.565] <-- reply(0)
+I[16:50:59.568] --> textDocument/publishDiagnostics
+I[16:50:59.568] --> textDocument/inactiveRegions
+I[16:50:59.568] --> reply:textDocument/documentLink(1) 148 ms
+I[16:50:59.568] --> reply:textDocument/inlayHint(2) 148 ms, error: Task was cancelled.
+I[16:50:59.568] --> reply:textDocument/inlayHint(3) 3 ms
+I[16:50:59.568] --> textDocument/clangd.fileStatus
+I[16:50:59.729] <-- textDocument/semanticTokens/full(4)
+I[16:50:59.729] --> reply:textDocument/semanticTokens/full(4) 0 ms
+I[16:50:59.729] --> textDocument/clangd.fileStatus
+[Error - 4:50:59 PM] Request textDocument/inlayHint failed.
+[object Object]
+I[16:50:59.759] <-- textDocument/documentLink(5)
+I[16:50:59.759] --> reply:textDocument/documentLink(5) 0 ms
+I[16:50:59.759] --> textDocument/clangd.fileStatus
+I[16:50:59.765] <-- textDocument/foldingRange(6)
+I[16:50:59.765] --> reply:textDocument/foldingRange(6) 0 ms
+I[16:50:59.800] <-- $/setTrace
+I[16:50:59.800] unhandled notification $/setTrace
+I[16:50:59.816] <-- $/setTrace
+I[16:50:59.816] unhandled notification $/setTrace
+I[16:50:59.860] <-- textDocument/foldingRange(7)
+I[16:50:59.861] --> reply:textDocument/foldingRange(7) 0 ms
+I[16:51:00.635] <-- textDocument/documentLink(8)
+I[16:51:00.635] --> reply:textDocument/documentLink(8) 0 ms
+I[16:51:00.635] --> textDocument/clangd.fileStatus
+I[16:51:01.347] <-- $/setTrace
+I[16:51:01.347] unhandled notification $/setTrace
+I[16:51:01.350] <-- textDocument/documentLink(9)
+I[16:51:01.350] --> reply:textDocument/documentLink(9) 0 ms
+I[16:51:01.350] --> textDocument/clangd.fileStatus
+I[16:51:01.434] <-- textDocument/documentSymbol(10)
+I[16:51:01.434] --> reply:textDocument/documentSymbol(10) 0 ms
+I[16:51:01.434] --> textDocument/clangd.fileStatus
+I[16:51:01.444] <-- textDocument/inlayHint(11)
+I[16:51:01.444] --> reply:textDocument/inlayHint(11) 0 ms
+I[16:51:01.444] --> textDocument/clangd.fileStatus
+I[16:51:03.227] <-- textDocument/inlayHint(12)
+I[16:51:03.227] --> reply:textDocument/inlayHint(12) 0 ms
+I[16:51:03.227] --> textDocument/clangd.fileStatus
+I[16:51:08.731] <-- textDocument/inlayHint(13)
+I[16:51:08.731] --> reply:textDocument/inlayHint(13) 0 ms
+I[16:51:08.731] --> textDocument/clangd.fileStatus
+I[16:51:14.184] <-- $/setTrace
+I[16:51:14.184] unhandled notification $/setTrace
+I[16:51:15.976] <-- $/setTrace
+I[16:51:15.976] unhandled notification $/setTrace
+I[16:51:18.164] Indexed c++17 standard library (incomplete due to errors): 14013 symbols, 11705 filtered
+I[16:51:20.356] <-- $/setTrace
+I[16:51:20.356] unhandled notification $/setTrace
+I[16:52:24.543] <-- $/setTrace
+I[16:52:24.543] unhandled notification $/setTrace
+I[16:52:28.596] <-- $/setTrace
+I[16:52:28.596] unhandled notification $/setTrace
+I[17:12:25.022] <-- $/setTrace
+I[17:12:25.022] unhandled notification $/setTrace

@@ -1,0 +1,97 @@
+I[16:31:38.411] clangd version 21.1.6
+I[16:31:38.411] Features: linux
+I[16:31:38.411] PID: 43445
+I[16:31:38.411] Working directory: /home/francesco/Documents/Cpp
+I[16:31:38.411] argv[0]: /usr/bin/clangd
+I[16:31:38.411] Starting LSP over stdin/stdout
+I[16:31:38.412] <-- initialize(0)
+I[16:31:38.537] --> reply:initialize(0) 124 ms
+I[16:31:40.288] <-- initialized
+I[16:31:40.295] <-- textDocument/didOpen
+I[16:31:40.478] <-- textDocument/codeAction(1)
+I[16:31:40.478] <-- textDocument/documentLink(2)
+I[16:31:40.478] Failed to find compilation database for /home/francesco/Documents/Cpp/bambino2.cpp
+I[16:31:40.478] ASTWorker building file /home/francesco/Documents/Cpp/bambino2.cpp version 1 with command clangd fallback
+[/home/francesco/Documents/Cpp]
+/usr/bin/clang -resource-dir=/usr/lib/clang/21 -- /home/francesco/Documents/Cpp/bambino2.cpp
+I[16:31:40.649] --> textDocument/clangd.fileStatus
+I[16:31:40.652] <-- textDocument/inlayHint(3)
+I[16:31:40.652] <-- textDocument/foldingRange(4)
+I[16:31:40.652] --> reply:textDocument/foldingRange(4) 0 ms
+I[16:31:40.652] <-- textDocument/foldingRange(5)
+I[16:31:40.653] --> reply:textDocument/foldingRange(5) 0 ms
+I[16:31:40.673] <-- $/cancelRequest
+I[16:31:40.673] <-- $/cancelRequest
+I[16:31:40.674] <-- textDocument/codeAction(6)
+I[16:31:40.674] <-- textDocument/inlayHint(7)
+I[16:31:41.148] <-- $/cancelRequest
+I[16:31:41.148] <-- $/cancelRequest
+I[16:31:41.148] <-- textDocument/codeAction(8)
+I[16:31:41.148] <-- textDocument/documentLink(9)
+I[16:31:41.162] <-- textDocument/foldingRange(10)
+I[16:31:41.162] <-- textDocument/foldingRange(11)
+I[16:31:41.162] --> reply:textDocument/foldingRange(10) 0 ms
+I[16:31:41.162] --> reply:textDocument/foldingRange(11) 0 ms
+I[16:31:41.172] <-- textDocument/semanticTokens/full(12)
+I[16:31:41.405] <-- $/cancelRequest
+I[16:31:41.405] <-- textDocument/documentLink(13)
+I[16:31:44.328] <-- $/setTrace
+I[16:31:44.328] unhandled notification $/setTrace
+I[16:31:51.724] Built preamble of size 4098220 for file /home/francesco/Documents/Cpp/bambino2.cpp version 1 in 11.08 seconds
+I[16:31:51.725] --> workspace/semanticTokens/refresh(0)
+I[16:31:51.725] Indexing c++17 standard library in the context of /home/francesco/Documents/Cpp/bambino2.cpp
+I[16:31:51.725] <-- reply(0)
+I[16:31:51.730] --> textDocument/publishDiagnostics
+I[16:31:51.730] --> textDocument/inactiveRegions
+I[16:31:51.730] --> reply:textDocument/codeAction(1) 11252 ms, error: Task was cancelled.
+I[16:31:51.730] --> reply:textDocument/documentLink(2) 11252 ms, error: Task was cancelled.
+I[16:31:51.730] --> reply:textDocument/inlayHint(3) 11078 ms, error: Task was cancelled.
+I[16:31:51.730] --> reply:textDocument/codeAction(6) 11056 ms, error: Task was cancelled.
+I[16:31:51.730] --> reply:textDocument/inlayHint(7) 11056 ms
+I[16:31:51.730] --> reply:textDocument/codeAction(8) 10582 ms
+I[16:31:51.730] --> reply:textDocument/documentLink(9) 10582 ms, error: Task was cancelled.
+I[16:31:51.730] --> reply:textDocument/semanticTokens/full(12) 10558 ms
+I[16:31:51.730] --> reply:textDocument/documentLink(13) 10325 ms
+I[16:31:51.730] --> textDocument/clangd.fileStatus
+[Error - 4:31:51 PM] Request textDocument/codeAction failed.
+[object Object]
+[Error - 4:31:51 PM] Request textDocument/documentLink failed.
+[object Object]
+[Error - 4:31:51 PM] Request textDocument/inlayHint failed.
+[object Object]
+[Error - 4:31:51 PM] Request textDocument/codeAction failed.
+[object Object]
+[Error - 4:31:51 PM] Request textDocument/documentLink failed.
+[object Object]
+I[16:31:53.226] <-- textDocument/semanticTokens/full(14)
+I[16:31:53.226] --> reply:textDocument/semanticTokens/full(14) 0 ms
+I[16:31:53.226] --> textDocument/clangd.fileStatus
+I[16:31:53.577] <-- textDocument/foldingRange(15)
+I[16:31:53.577] --> reply:textDocument/foldingRange(15) 0 ms
+I[16:31:54.956] Indexed c++17 standard library (incomplete due to errors): 14013 symbols, 11705 filtered
+I[16:31:56.106] <-- textDocument/foldingRange(16)
+I[16:31:56.106] --> reply:textDocument/foldingRange(16) 0 ms
+I[16:32:14.256] <-- textDocument/codeAction(17)
+I[16:32:14.256] --> reply:textDocument/codeAction(17) 0 ms
+I[16:32:14.256] --> textDocument/clangd.fileStatus
+I[16:32:14.263] <-- textDocument/documentLink(18)
+I[16:32:14.263] --> reply:textDocument/documentLink(18) 0 ms
+I[16:32:14.263] --> textDocument/clangd.fileStatus
+I[16:32:14.293] <-- textDocument/documentSymbol(19)
+I[16:32:14.293] --> reply:textDocument/documentSymbol(19) 0 ms
+I[16:32:14.293] --> textDocument/clangd.fileStatus
+I[16:32:14.297] <-- textDocument/inlayHint(20)
+I[16:32:14.298] --> reply:textDocument/inlayHint(20) 0 ms
+I[16:32:14.298] --> textDocument/clangd.fileStatus
+I[16:32:16.256] <-- textDocument/semanticTokens/full(21)
+I[16:32:16.256] --> reply:textDocument/semanticTokens/full(21) 0 ms
+I[16:32:16.256] --> textDocument/clangd.fileStatus
+I[16:32:21.206] <-- textDocument/inlayHint(22)
+I[16:32:21.206] --> reply:textDocument/inlayHint(22) 0 ms
+I[16:32:21.206] --> textDocument/clangd.fileStatus
+I[16:32:22.722] <-- textDocument/inlayHint(23)
+I[16:32:22.722] --> reply:textDocument/inlayHint(23) 0 ms
+I[16:32:22.722] --> textDocument/clangd.fileStatus
+I[16:32:25.134] <-- textDocument/inlayHint(24)
+I[16:32:25.134] --> reply:textDocument/inlayHint(24) 0 ms
+I[16:32:25.134] --> textDocument/clangd.fileStatus

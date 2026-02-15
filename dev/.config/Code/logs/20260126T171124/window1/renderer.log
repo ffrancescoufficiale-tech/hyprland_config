@@ -1,0 +1,264 @@
+2026-01-26 17:11:27.695 [info] Started local extension host with pid 6049.
+2026-01-26 17:11:28.420 [info] MCP Registry configured: https://api.mcp.github.com
+2026-01-26 17:11:29.805 [error] Ignoring clangd.onConfigChanged.forceEnable as clangd.onConfigChanged is "prompt"
+2026-01-26 17:11:29.867 [error] Ignoring clangd.onConfigChanged.forceEnable as clangd.onConfigChanged is "prompt"
+2026-01-26 17:11:30.960 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-01-26 17:11:31.584 [info] [perf] Render performance baseline is 12ms
+2026-01-26 17:11:32.202 [error] [Extension Host] (node:6049) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-01-26 17:11:32.267 [info] Auto updating outdated extensions. github.copilot-chat, llvm-vs-code-extensions.vscode-clangd, ms-azuretools.vscode-containers
+2026-01-26 17:11:35.067 [error] [UriError]: Scheme contains illegal characters.: Error: [UriError]: Scheme contains illegal characters.
+    at m8 (file:///opt/visual-studio-code/resources/app/out/main.js:30:64420)
+    at new ud (file:///opt/visual-studio-code/resources/app/out/main.js:30:67800)
+    at new Jr (file:///opt/visual-studio-code/resources/app/out/main.js:30:69238)
+    at ud.revive (file:///opt/visual-studio-code/resources/app/out/main.js:30:69015)
+    at A2.call (file:///opt/visual-studio-code/resources/app/out/main.js:91:106730)
+    at Uf.s (file:///opt/visual-studio-code/resources/app/out/main.js:31:14882)
+    at Uf.q (file:///opt/visual-studio-code/resources/app/out/main.js:31:14405)
+    at oa.value (file:///opt/visual-studio-code/resources/app/out/main.js:31:13807)
+    at P.C (file:///opt/visual-studio-code/resources/app/out/main.js:30:2328)
+    at P.D (file:///opt/visual-studio-code/resources/app/out/main.js:30:2398)
+    at P.fire (file:///opt/visual-studio-code/resources/app/out/main.js:30:2615)
+    at oa.value (file:///opt/visual-studio-code/resources/app/out/main.js:28:5389)
+    at P.C (file:///opt/visual-studio-code/resources/app/out/main.js:30:2328)
+    at P.fire (file:///opt/visual-studio-code/resources/app/out/main.js:30:2546)
+    at oa.value (file:///opt/visual-studio-code/resources/app/out/main.js:28:5573)
+    at P.C (file:///opt/visual-studio-code/resources/app/out/main.js:30:2328)
+    at P.fire (file:///opt/visual-studio-code/resources/app/out/main.js:30:2546)
+    at W (file:///opt/visual-studio-code/resources/app/out/main.js:28:7839)
+    at IpcMainImpl.i (file:///opt/visual-studio-code/resources/app/out/main.js:36:10842)
+    at IpcMainImpl.emit (node:events:519:28)
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:106626)
+    at Session.emit (node:events:519:28)
+2026-01-26 17:11:39.693 [info] Extension host (LocalProcess pid: 6049) is unresponsive.
+2026-01-26 17:11:41.035 [info] Extension host (LocalProcess pid: 6049) is responsive.
+2026-01-26 17:11:41.035 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-01-26 17:11:42.543 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-01-26 17:46:49.269 [warning] [backup tracker] suspended, ignoring dirty change event file:///home/francesco/Documents/codingCPP/ciao.cpp 
+2026-01-26 17:46:49.270 [warning] [backup tracker] suspended, ignoring dirty change event untitled:/home/francesco/Documents/Cpp/Cpp 
+2026-01-26 17:46:49.274 [warning] [backup tracker] suspended, ignoring unregister event untitled:/home/francesco/Documents/Cpp/Cpp 
+2026-01-26 17:46:49.671 [info] Started local extension host with pid 23677.
+2026-01-26 17:46:49.770 [info] MCP Registry configured: https://api.mcp.github.com
+2026-01-26 17:46:49.945 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-01-26 17:46:52.281 [info] [perf] Render performance baseline is 13ms
+2026-01-26 17:47:21.768 [error] [Extension Host] (node:23677) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-01-26 17:48:08.539 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 17:48:39.891 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 17:49:04.668 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 17:49:06.305 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 17:49:07.931 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 17:49:14.383 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 17:49:15.783 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 17:49:20.471 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 17:50:28.516 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 17:50:30.426 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 17:51:20.878 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 17:51:49.833 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 17:51:50.345 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 17:52:13.422 [error] [Extension Host] TypeError: Cannot redefine property: name
+	at defineProperty (<anonymous>)
+	at n (/home/francesco/.vscode/extensions/ms-azuretools.vscode-containers-2.4.0/dist/extension.bundle.js:1:219)
+	at /home/francesco/.vscode/extensions/ms-azuretools.vscode-containers-2.4.0/dist/extension.bundle.js:22:66647
+	at /home/francesco/.vscode/extensions/ms-azuretools.vscode-containers-2.4.0/dist/extension.bundle.js:1:282
+	at /home/francesco/.vscode/extensions/ms-azuretools.vscode-containers-2.4.0/dist/extension.bundle.js:23:7431
+	at /home/francesco/.vscode/extensions/ms-azuretools.vscode-containers-2.4.0/dist/extension.bundle.js:1:282
+	at /home/francesco/.vscode/extensions/ms-azuretools.vscode-containers-2.4.0/dist/extension.bundle.js:25:6529
+	at async getAICore (/home/francesco/.vscode/extensions/ms-azuretools.vscode-containers-2.4.0/dist/extension.bundle.js:25:6495)
+	at async oneDataSystemClientFactory (/home/francesco/.vscode/extensions/ms-azuretools.vscode-containers-2.4.0/dist/extension.bundle.js:25:7303)
+2026-01-26 17:53:32.783 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 17:53:33.566 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 17:53:34.016 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 17:53:35.615 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 17:53:37.468 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 17:53:38.232 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 17:53:39.193 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 17:53:40.079 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 17:53:40.720 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 17:53:41.456 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 17:53:43.797 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 17:53:44.447 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:01:22.623 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:01:24.845 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:04:06.438 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:05:03.397 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:05:19.178 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:05:28.676 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:08:34.940 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:10:26.567 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:10:32.200 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:10:34.696 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:14:22.656 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:14:23.883 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:14:28.389 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:14:41.288 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:14:42.072 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:15:24.042 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:15:26.274 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:15:32.498 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:16:13.860 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:16:14.873 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:16:46.319 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:16:47.330 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:17:07.783 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:17:08.150 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:17:10.000 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:17:10.735 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:17:13.399 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:17:13.632 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:17:19.694 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:17:20.398 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:17:23.674 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:17:25.645 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:17:27.798 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:17:30.164 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:17:44.310 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:17:44.931 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:17:45.948 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:18:31.746 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:18:32.045 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:18:47.194 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:18:47.445 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:18:47.694 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:18:50.961 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:19:28.526 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:19:28.842 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:19:29.543 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:23:01.350 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:23:44.579 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:25:38.072 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:25:38.228 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:25:39.306 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:25:39.756 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:25:39.910 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:25:40.803 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:25:41.579 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:25:42.999 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:25:44.889 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:25:46.913 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:25:48.555 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:25:49.055 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:25:49.999 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:25:50.619 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:25:57.105 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:25:57.421 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:25:57.577 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:25:59.786 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:26:00.890 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:26:01.138 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:26:01.529 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:26:01.758 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:26:02.033 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:26:02.160 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:26:03.204 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:26:10.716 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:26:15.911 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:26:19.591 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:26:20.992 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:26:22.976 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:26:28.157 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:26:30.832 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:27:02.405 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:32:58.348 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:33:17.931 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:33:18.114 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:33:19.867 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:33:22.034 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:33:22.617 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:33:23.004 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:33:26.748 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:33:28.087 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:33:28.832 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:33:29.573 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:33:30.176 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:33:30.603 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:33:31.757 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:33:32.075 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:33:32.393 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:33:34.092 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:33:42.749 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:34:25.304 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:34:25.520 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:34:26.421 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:34:27.204 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:34:27.774 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:34:29.422 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:35:35.641 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:35:39.346 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:35:40.532 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:35:45.231 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:35:45.631 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:35:52.473 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:35:52.716 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:35:53.599 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:36:06.033 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:36:08.236 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:36:10.100 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:36:13.087 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:36:13.454 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:36:15.154 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:36:15.808 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:36:16.205 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:36:19.055 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:36:19.989 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:36:20.553 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:36:29.981 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:36:54.059 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:36:58.493 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:38:25.577 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:38:27.668 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:38:28.769 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:39:26.194 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:39:26.351 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:39:27.159 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:39:28.490 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:39:32.125 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:39:33.433 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:39:38.679 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:39:39.379 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:39:39.940 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:39:41.332 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:39:41.516 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:39:42.964 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:39:43.716 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:39:45.656 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:39:46.429 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:39:46.796 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:39:48.663 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:39:53.644 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:39:58.133 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:39:59.614 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:39:59.914 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:40:00.280 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:40:00.897 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:40:31.365 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:40:34.388 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:40:41.982 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:41:23.101 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:41:25.930 [error] An unknown error occurred. Please consult the log for more details.
+2026-01-26 18:41:28.052 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:41:39.986 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:41:45.253 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:41:47.903 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:41:48.219 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:41:48.583 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:41:53.536 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:41:54.169 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:41:55.406 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:41:55.911 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:41:57.153 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:41:57.874 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:41:58.319 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:41:59.143 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:41:59.310 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:41:59.487 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:42:00.104 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:42:03.005 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:42:03.305 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:42:21.504 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:42:22.337 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:42:27.777 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:42:39.454 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:42:42.672 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:42:53.955 [warning] [LM] No provider registered for vendor copilot
+2026-01-26 18:42:57.607 [warning] [LM] No provider registered for vendor copilot

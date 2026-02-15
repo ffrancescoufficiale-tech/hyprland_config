@@ -1,0 +1,25 @@
+2026-01-26 17:11:41.037 [info] Client: Pylance client (2025.10.4) started with python extension (2026.0.0)
+2026-01-26 17:11:41.567 [info] (6496): Server root directory: file:///home/francesco/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist
+2026-01-26 17:11:41.567 [info] (6496): Pylance language server 2025.10.4 (pyright version 1.1.407, commit 906e40aa) starting
+2026-01-26 17:11:41.570 [info] (6496): Starting service instance "codingCPP" for workspace "/home/francesco/Documents/codingCPP"
+2026-01-26 17:11:42.560 [info] (6496): Loading background bundle file:///home/francesco/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist/copilot-background.bundle.js into file:///home/francesco/Documents/codingCPP...
+2026-01-26 17:11:42.742 [info] (6496): FG(codingCPP): Setting environmentName for service "codingCPP": "3.13.7 (global)"
+2026-01-26 17:11:42.742 [info] (6496): FG(codingCPP): Setting pythonPath for service "codingCPP": "/sbin/python"
+2026-01-26 17:11:42.742 [info] (6496): FG(codingCPP): No include entries specified; assuming /home/francesco/Documents/codingCPP
+2026-01-26 17:11:42.742 [info] (6496): FG(codingCPP): Auto-excluding **/node_modules
+2026-01-26 17:11:42.742 [info] (6496): FG(codingCPP): Auto-excluding **/__pycache__
+2026-01-26 17:11:42.742 [info] (6496): FG(codingCPP): Auto-excluding **/.*
+2026-01-26 17:11:44.587 [info] (6496): FG(codingCPP): Assuming Python version 3.14.2.final.0
+2026-01-26 17:11:48.537 [info] (6496): BG(codingCPP): Loaded external background bundle file:///home/francesco/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist/copilot-background.bundle.js. 
+2026-01-26 17:11:48.537 [info] (6496): PQ(codingCPP): Priority queue background worker(2) root directory: file:///home/francesco/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist
+2026-01-26 17:11:48.537 [info] (6496): PQ(codingCPP): Priority queue background worker(2) started
+2026-01-26 17:11:48.537 [info] (6496): Settings have not changed. Skipping update.
+2026-01-26 17:11:48.992 [info] (6496): Starting Mcp server id:4321 ...
+2026-01-26 17:11:49.004 [info] (6496): IDX(codingCPP): Indexer background runner(3) root directory: file:///home/francesco/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist (index)
+2026-01-26 17:11:49.004 [info] (6496): IDX(codingCPP): Indexing(3) started
+2026-01-26 17:11:49.255 [info] (6496): FG(codingCPP): No source files found.
+2026-01-26 17:11:53.980 [info] (6496): BG(codingCPP): Long operation: SemanticTokens range 0:0 - 20:17 at file:///home/francesco/Documents/astropi/main.py (4556ms)
+2026-01-26 17:12:10.728 [info] (6496): IDX(codingCPP): Long operation: scan packages file:///home/francesco/Documents/codingCPP (21817ms)
+2026-01-26 17:12:10.729 [info] (6496): IDX(codingCPP): scanned(3) 142 files over 1 exec env
+2026-01-26 17:12:11.938 [info] (6496): IDX(codingCPP): indexed(3) 142 files over 1 exec env
+2026-01-26 17:12:11.955 [info] (6496): IDX(codingCPP): Indexing finished(3).

@@ -1,0 +1,123 @@
+2026-01-19 15:41:47.235 [info] Extension host with pid 15991 started
+2026-01-19 15:41:47.235 [info] Skipping acquiring lock for /home/francesco/.config/Code/User/workspaceStorage/f9035677477f1f306afeab9d49c013be.
+2026-01-19 15:41:47.357 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-01-19 15:41:47.371 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-01-19 15:41:47.381 [info] ExtensionService#_doActivateExtension llvm-vs-code-extensions.vscode-clangd, startup: false, activationEvent: 'onLanguage:cpp'
+2026-01-19 15:41:47.435 [info] ExtensionService#_doActivateExtension ms-vscode.cpptools, startup: false, activationEvent: 'onLanguage:cpp'
+2026-01-19 15:41:47.715 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-01-19 15:41:47.723 [info] Extension host terminating: renderer closed the MessagePort
+2026-01-19 15:41:47.731 [error] ProxyResolver#resolveProxy DIRECT Canceled: Canceled
+	at new OU (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120707)
+	at AE.U (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:125317)
+	at s.<computed>.n.charCodeAt.s.<computed> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:122811)
+	at eA.resolveProxy (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:113:76865)
+	at Object.resolveProxy (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:215:23219)
+	at useProxySettings (/opt/visual-studio-code/resources/app/node_modules/@vscode/proxy-agent/out/index.js:208:16)
+	at /opt/visual-studio-code/resources/app/node_modules/@vscode/proxy-agent/out/index.js:145:13
+	at /opt/visual-studio-code/resources/app/node_modules/@vscode/proxy-agent/out/index.js:791:13 
+2026-01-19 15:41:47.736 [info] Eager extensions activated
+2026-01-19 15:41:47.737 [error] Activating extension vscode.debug-auto-launch failed due to an error:
+2026-01-19 15:41:47.737 [error] Canceled: Canceled
+	at new OU (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120707)
+	at AE.U (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:125317)
+	at s.<computed>.n.charCodeAt.s.<computed> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:122811)
+	at kK.fb (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:12287)
+	at Object.actualActivateExtension (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:9528)
+	at aA.n (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:13411)
+	at aA.m (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:13372)
+	at aA.l (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:12828)
+	at new aA (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:12755)
+	at oA.k (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:12317)
+	at oA.j (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:12272)
+	at file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:11243
+	at Array.map (<anonymous>)
+	at oA.h (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:11231)
+	at oA.activateById (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:11143)
+	at kK.bb (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10754)
+	at kK.lb (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:15565)
+	at file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:16209
+2026-01-19 15:41:47.737 [error] Activating extension vscode.merge-conflict failed due to an error:
+2026-01-19 15:41:47.737 [error] Canceled: Canceled
+	at new OU (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120707)
+	at AE.U (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:125317)
+	at s.<computed>.n.charCodeAt.s.<computed> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:122811)
+	at kK.fb (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:12287)
+	at Object.actualActivateExtension (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:9528)
+	at aA.n (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:13411)
+	at aA.m (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:13372)
+	at aA.l (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:12828)
+	at new aA (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:12755)
+	at oA.k (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:12317)
+	at oA.j (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:12272)
+	at file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:11243
+	at Array.map (<anonymous>)
+	at oA.h (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:11231)
+	at oA.activateById (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:11143)
+	at kK.bb (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10754)
+	at kK.lb (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:15565)
+	at file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:16209
+2026-01-19 15:41:47.737 [error] Activating extension ms-vscode-remote.remote-containers failed due to an error:
+2026-01-19 15:41:47.737 [error] Canceled: Canceled
+	at new OU (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120707)
+	at AE.U (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:125317)
+	at s.<computed>.n.charCodeAt.s.<computed> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:122811)
+	at kK.fb (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:12287)
+	at Object.actualActivateExtension (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:9528)
+	at aA.n (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:13411)
+	at aA.m (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:13372)
+	at aA.l (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:12828)
+	at new aA (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:12755)
+	at oA.k (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:12317)
+	at oA.j (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:12272)
+	at file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:11243
+	at Array.map (<anonymous>)
+	at oA.h (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:11231)
+	at oA.activateById (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:11143)
+	at kK.bb (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10754)
+	at kK.lb (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:15565)
+	at file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:16209
+2026-01-19 15:41:47.741 [error] Error: Channel has been closed
+	at s (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:2569)
+	at Object.append (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:2666)
+	at Socket.<anonymous> (/home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0/out/bundle.js:44:37738)
+	at Socket.emit (node:events:519:28)
+	at addChunk (node:internal/streams/readable:561:12)
+	at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+	at Readable.push (node:internal/streams/readable:392:5)
+	at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+2026-01-19 15:41:47.749 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-19 15:41:47.749 [error] Error: Channel has been closed
+	at s (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:2569)
+	at Object.appendLine (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:2708)
+	at _4.logOutputMessage (/home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0/out/bundle.js:41:489)
+	at _4.error (/home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0/out/bundle.js:41:379)
+	at _4.handleFailedRequest (/home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0/out/bundle.js:44:8418)
+	at _4.handleFailedRequest (/home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0/out/bundle.js:235:9324)
+	at /home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0/out/bundle.js:39:74183
+	at processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at runNextTicks (node:internal/process/task_queues:69:3)
+	at process.processImmediate (node:internal/timers:453:9)
+	at async hv.provideLinks (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:144:163630)
+2026-01-19 15:41:47.749 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-19 15:41:47.749 [error] Error: Channel has been closed
+	at s (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:2569)
+	at Object.appendLine (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:2708)
+	at _4.logOutputMessage (/home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0/out/bundle.js:41:489)
+	at _4.error (/home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0/out/bundle.js:41:379)
+	at _4.handleFailedRequest (/home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0/out/bundle.js:44:8418)
+	at _4.handleFailedRequest (/home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0/out/bundle.js:235:9324)
+	at provideInlayHints (/home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0/out/bundle.js:39:110763)
+	at processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at runNextTicks (node:internal/process/task_queues:69:3)
+	at process.processImmediate (node:internal/timers:453:9)
+	at async b1.provideInlayHints (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:144:161848)
+2026-01-19 15:41:47.750 [error] Error: Channel has been closed
+	at s (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:2569)
+	at Object.append (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:2666)
+	at Socket.<anonymous> (/home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0/out/bundle.js:44:37738)
+	at Socket.emit (node:events:519:28)
+	at addChunk (node:internal/streams/readable:561:12)
+	at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+	at Readable.push (node:internal/streams/readable:392:5)
+	at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+2026-01-19 15:41:47.750 [info] Extension host with pid 15991 exiting with code 0

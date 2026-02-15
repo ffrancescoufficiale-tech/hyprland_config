@@ -1,0 +1,18 @@
+I[15:41:47.548] clangd version 21.1.6
+I[15:41:47.548] Features: linux
+I[15:41:47.548] PID: 16065
+I[15:41:47.548] Working directory: /home/francesco/Documents/codingCPP
+I[15:41:47.548] argv[0]: /usr/bin/clangd
+I[15:41:47.548] Starting LSP over stdin/stdout
+I[15:41:47.548] <-- initialize(0)
+I[15:41:47.548] --> reply:initialize(0) 0 ms
+I[15:41:47.551] <-- initialized
+I[15:41:47.556] <-- textDocument/didOpen
+I[15:41:47.595] Failed to find compilation database for /home/francesco/Documents/codingCPP/ciao.cpp
+I[15:41:47.595] ASTWorker building file /home/francesco/Documents/codingCPP/ciao.cpp version 1 with command clangd fallback
+[/home/francesco/Documents/codingCPP]
+/usr/bin/clang -resource-dir=/usr/lib/clang/21 -- /home/francesco/Documents/codingCPP/ciao.cpp
+I[15:41:47.625] <-- textDocument/documentLink(1)
+I[15:41:47.625] <-- textDocument/inlayHint(2)
+I[15:41:47.715] <-- $/setTrace
+I[15:41:47.715] unhandled notification $/setTrace

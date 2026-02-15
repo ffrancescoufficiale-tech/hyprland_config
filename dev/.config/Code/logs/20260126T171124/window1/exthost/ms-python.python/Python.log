@@ -1,0 +1,7 @@
+2026-01-26 17:11:34.528 [info] Native locator: Refresh started
+2026-01-26 17:11:34.541 [info] Native locator: Refresh started
+2026-01-26 17:11:35.678 [info] > pyenv which python
+2026-01-26 17:11:35.678 [info] cwd: .
+2026-01-26 17:11:35.728 [info] Python interpreter path: /sbin/python
+2026-01-26 17:11:42.568 [info] Starting Pylance language server.
+2026-01-26 17:11:58.410 [info] Native locator: Refresh finished in 25791 ms

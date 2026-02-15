@@ -1,0 +1,7 @@
+2026-02-14 12:42:54.209 [info] Getting Manifest... ms-vscode.cpptools
+2026-02-14 12:42:55.347 [info] Installing extension: ms-vscode.cpptools {"productVersion":{"version":"1.108.0","date":"2026-01-08T13:53:10.781Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/francesco/.vscode/extensions/extensions.json","path":"/home/francesco/.vscode/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-02-14 12:46:10.511 [info] Extension signature verification result for ms-vscode.cpptools: Success. Internal Code: 0. Executed: true. Duration: 3105ms.
+2026-02-14 12:46:11.740 [info] Extracted extension to file:///home/francesco/.vscode/extensions/ms-vscode.cpptools-1.30.5-linux-x64: ms-vscode.cpptools
+2026-02-14 12:46:11.841 [info] Renamed to /home/francesco/.vscode/extensions/ms-vscode.cpptools-1.30.5-linux-x64
+2026-02-14 12:46:11.887 [info] Marked extension as removed ms-vscode.cpptools-1.30.4-linux-x64
+2026-02-14 12:46:11.890 [info] Extension installed successfully: ms-vscode.cpptools vscode-userdata:/home/francesco/.vscode/extensions/extensions.json

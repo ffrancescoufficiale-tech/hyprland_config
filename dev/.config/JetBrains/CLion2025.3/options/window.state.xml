@@ -1,0 +1,23 @@
+<application>
+  <component name="DimensionService">
+    <size key="GridCell.Tab.0.left.0.0.2560.1440" width="2434" height="403" />
+    <size key="GridCell.Tab.0.center.0.0.2560.1440" width="2434" height="403" />
+    <size key="GridCell.Tab.0.right.0.0.2560.1440" width="2434" height="403" />
+    <size key="GridCell.Tab.0.bottom.0.0.2560.1440" width="2434" height="403" />
+    <size key="GridCell.Tab.1.left.0.0.2560.1440" width="2478" height="283" />
+    <size key="GridCell.Tab.1.center.0.0.2560.1440" width="2478" height="283" />
+    <size key="GridCell.Tab.1.right.0.0.2560.1440" width="2478" height="283" />
+    <size key="GridCell.Tab.1.bottom.0.0.2560.1440" width="2478" height="283" />
+    <size key="GridCell.Tab.2.left.0.0.2560.1440" width="2478" height="283" />
+    <size key="GridCell.Tab.2.center.0.0.2560.1440" width="2478" height="283" />
+    <size key="GridCell.Tab.2.right.0.0.2560.1440" width="2478" height="283" />
+    <size key="GridCell.Tab.2.bottom.0.0.2560.1440" width="2478" height="283" />
+    <size key="GridCell.Tab.3.left.0.0.2560.1440" width="2478" height="283" />
+    <size key="GridCell.Tab.3.center.0.0.2560.1440" width="2478" height="283" />
+    <size key="GridCell.Tab.3.right.0.0.2560.1440" width="2478" height="283" />
+    <size key="GridCell.Tab.3.bottom.0.0.2560.1440" width="2478" height="283" />
+  </component>
+  <component name="WindowManager">
+    <frame x="1493" y="427" width="839" height="619" />
+  </component>
+</application>

@@ -1,0 +1,8 @@
+2026-01-31 16:31:34.716 [error] Failed to set sticky bit on /tmp/francesco-code-zsh: Error: ENOENT: no such file or directory, chmod '/tmp/francesco-code-zsh'
+2026-01-31 16:32:58.578 [info] Revived process, old id f9035677477f1f306afeab9d49c013be-1 -> new id 2
+2026-01-31 16:32:58.643 [info] Expanding terminal instance, old id f9035677477f1f306afeab9d49c013be-1 -> new id 2
+2026-01-31 16:32:59.185 [warning] Persistent process "2": Process had no disconnect runners but was an orphan
+2026-01-31 16:32:59.186 [info] Persistent process reconnection "2"
+2026-01-31 16:32:59.459 [info] Persistent process "2": Replaying 6876 chars and 1 size events
+2026-01-31 16:33:27.969 [info] Expanding terminal instance, old id f85ef4a8d68ed0418598c7f94dc0bb97-1 -> new id undefined
+2026-01-31 16:33:27.969 [warning] Couldn't get layout info, a terminal was probably disconnected Could not find pty 1 on pty host

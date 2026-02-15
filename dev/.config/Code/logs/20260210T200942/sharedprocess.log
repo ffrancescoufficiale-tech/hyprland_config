@@ -1,0 +1,12 @@
+2026-02-10 20:09:49.163 [info] Deleted marked for removal extension from disk ms-vscode.cmake-tools /home/francesco/.vscode/extensions/ms-vscode.cmake-tools-1.22.26
+2026-02-10 20:09:49.164 [info] Deleted marked for removal extension from disk ms-vscode.cpptools /home/francesco/.vscode/extensions/ms-vscode.cpptools-1.29.3-linux-x64
+2026-02-10 20:09:49.169 [info] Deleted marked for removal extension from disk ms-azuretools.vscode-containers /home/francesco/.vscode/extensions/ms-azuretools.vscode-containers-2.4.0
+2026-02-10 20:09:49.199 [info] Deleted marked for removal extension from disk ms-vscode-remote.remote-containers /home/francesco/.vscode/extensions/ms-vscode-remote.remote-containers-0.437.0
+2026-02-10 20:10:53.483 [info] Getting Manifest... ms-vscode.cpptools
+2026-02-10 20:11:54.658 [info] Installing extension: ms-vscode.cpptools {"productVersion":{"version":"1.109.1","date":"2026-02-09T20:18:30.539Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/francesco/.vscode/extensions/extensions.json","path":"/home/francesco/.vscode/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-02-10 20:12:28.383 [warning] Failed downloading vsix. net::ERR_CONNECTION_RESET. Retry again... ms-vscode.cpptools
+2026-02-10 20:12:55.027 [warning] Failed downloading vsix. net::ERR_CONNECTION_RESET. Retry again... ms-vscode.cpptools
+2026-02-10 20:13:26.539 [error] Error while installing the extension ms-vscode.cpptools net::ERR_CONNECTION_RESET vscode-userdata:/home/francesco/.vscode/extensions/extensions.json
+2026-02-10 20:13:26.539 [error] [uncaught exception in sharedProcess]: net::ERR_CONNECTION_RESET: Error: net::ERR_CONNECTION_RESET
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/utility_init:2:10725)
+    at SimpleURLLoaderWrapper.emit (node:events:519:28)

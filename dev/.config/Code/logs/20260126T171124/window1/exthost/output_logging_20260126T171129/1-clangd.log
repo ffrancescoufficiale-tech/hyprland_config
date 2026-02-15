@@ -1,0 +1,62 @@
+I[17:11:34.834] clangd version 21.1.6
+I[17:11:34.834] Features: linux
+I[17:11:34.834] PID: 6347
+I[17:11:34.834] Working directory: /home/francesco/Documents/codingCPP
+I[17:11:34.834] argv[0]: /usr/bin/clangd
+I[17:11:34.834] Starting LSP over stdin/stdout
+I[17:11:34.834] <-- initialize(0)
+I[17:11:35.048] --> reply:initialize(0) 213 ms
+I[17:11:35.689] <-- initialized
+I[17:11:35.696] <-- textDocument/didOpen
+I[17:11:35.780] Failed to find compilation database for /home/francesco/Documents/codingCPP/ciao.cpp
+I[17:11:35.780] ASTWorker building file /home/francesco/Documents/codingCPP/ciao.cpp version 1 with command clangd fallback
+[/home/francesco/Documents/codingCPP]
+/usr/bin/clang -resource-dir=/usr/lib/clang/21 -- /home/francesco/Documents/codingCPP/ciao.cpp
+I[17:11:37.379] --> textDocument/clangd.fileStatus
+I[17:11:48.787] Built preamble of size 4098220 for file /home/francesco/Documents/codingCPP/ciao.cpp version 1 in 11.41 seconds
+I[17:11:48.787] --> workspace/semanticTokens/refresh(0)
+I[17:11:48.787] Indexing c++17 standard library in the context of /home/francesco/Documents/codingCPP/ciao.cpp
+I[17:11:48.788] <-- reply(0)
+I[17:11:48.791] --> textDocument/publishDiagnostics
+I[17:11:48.791] --> textDocument/inactiveRegions
+I[17:11:48.791] --> textDocument/clangd.fileStatus
+I[17:12:08.860] Indexed c++17 standard library (incomplete due to errors): 14013 symbols, 11705 filtered
+I[17:46:18.929] <-- textDocument/didOpen
+I[17:46:18.929] Failed to find compilation database for /home/francesco/Documents/Cpp/bambinoex.cpp
+I[17:46:18.929] ASTWorker building file /home/francesco/Documents/Cpp/bambinoex.cpp version 1 with command clangd fallback
+[/home/francesco/Documents/Cpp]
+/usr/bin/clang -resource-dir=/usr/lib/clang/21 -- /home/francesco/Documents/Cpp/bambinoex.cpp
+I[17:46:18.933] --> textDocument/clangd.fileStatus
+I[17:46:18.937] Built preamble of size 251848 for file /home/francesco/Documents/Cpp/bambinoex.cpp version 1 in 0.00 seconds
+I[17:46:18.937] --> workspace/semanticTokens/refresh(1)
+I[17:46:18.937] --> textDocument/clangd.fileStatus
+I[17:46:18.939] --> textDocument/publishDiagnostics
+I[17:46:18.939] --> textDocument/inactiveRegions
+I[17:46:18.939] --> textDocument/clangd.fileStatus
+I[17:46:18.940] <-- textDocument/documentSymbol(1)
+I[17:46:18.940] --> reply:textDocument/documentSymbol(1) 0 ms
+I[17:46:18.940] --> textDocument/clangd.fileStatus
+I[17:46:18.941] <-- reply(1)
+I[17:46:18.951] <-- textDocument/semanticTokens/full(2)
+I[17:46:18.951] --> reply:textDocument/semanticTokens/full(2) 0 ms
+I[17:46:18.951] --> textDocument/clangd.fileStatus
+I[17:46:18.957] <-- textDocument/inlayHint(3)
+I[17:46:18.957] <-- textDocument/documentLink(4)
+I[17:46:18.957] --> reply:textDocument/inlayHint(3) 0 ms
+I[17:46:18.957] --> reply:textDocument/documentLink(4) 0 ms
+I[17:46:18.957] --> textDocument/clangd.fileStatus
+I[17:46:19.236] <-- textDocument/foldingRange(5)
+I[17:46:19.236] --> reply:textDocument/foldingRange(5) 0 ms
+I[17:46:20.125] <-- textDocument/foldingRange(6)
+I[17:46:20.126] --> reply:textDocument/foldingRange(6) 0 ms
+I[17:46:20.600] <-- textDocument/semanticTokens/full(7)
+I[17:46:20.600] --> reply:textDocument/semanticTokens/full(7) 0 ms
+I[17:46:20.600] --> textDocument/clangd.fileStatus
+I[17:46:22.359] <-- textDocument/foldingRange(8)
+I[17:46:22.359] --> reply:textDocument/foldingRange(8) 0 ms
+I[17:46:49.300] <-- textDocument/inlayHint(9)
+I[17:46:49.300] --> reply:textDocument/inlayHint(9) 0 ms
+I[17:46:49.300] --> textDocument/clangd.fileStatus
+I[17:46:49.300] <-- textDocument/documentLink(10)
+I[17:46:49.300] --> reply:textDocument/documentLink(10) 0 ms
+I[17:46:49.300] --> textDocument/clangd.fileStatus

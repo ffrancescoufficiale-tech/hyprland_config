@@ -1,0 +1,153 @@
+2026-02-09 19:31:21.757 [info] Extension host with pid 11888 started
+2026-02-09 19:31:21.757 [info] Skipping acquiring lock for /home/francesco/.config/Code/User/workspaceStorage/f85ef4a8d68ed0418598c7f94dc0bb97.
+2026-02-09 19:31:21.764 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-02-09 19:31:21.832 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-02-09 19:31:21.870 [info] ExtensionService#_doActivateExtension llvm-vs-code-extensions.vscode-clangd, startup: false, activationEvent: 'onLanguage:cpp'
+2026-02-09 19:31:21.954 [info] ExtensionService#_doActivateExtension ms-vscode.cpptools, startup: false, activationEvent: 'onLanguage:cpp'
+2026-02-09 19:31:24.623 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-02-09 19:31:24.838 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-02-09 19:31:25.077 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-02-09 19:31:25.541 [info] Eager extensions activated
+2026-02-09 19:31:25.581 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-02-09 19:31:25.683 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-02-09 19:31:25.862 [info] ExtensionService#_doActivateExtension ms-vscode-remote.remote-containers, startup: false, activationEvent: 'onStartupFinished'
+2026-02-09 19:31:37.923 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:31:37.923 [error] {"a":true,"b":null}
+2026-02-09 19:31:37.923 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:31:37.923 [error] {"a":true,"b":null}
+2026-02-09 19:31:37.923 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:31:37.923 [error] {"a":true,"b":null}
+2026-02-09 19:31:37.923 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:31:37.923 [error] {"a":true,"b":null}
+2026-02-09 19:31:37.924 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:31:37.924 [error] {"a":true,"b":null}
+2026-02-09 19:31:37.924 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:31:37.924 [error] {"a":true,"b":null}
+2026-02-09 19:31:37.924 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:31:37.924 [error] {"a":true,"b":null}
+2026-02-09 19:31:37.924 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:31:37.924 [error] {"a":true,"b":null}
+2026-02-09 19:31:37.925 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:31:37.925 [error] {"a":true,"b":null}
+2026-02-09 19:31:37.925 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:31:37.925 [error] {"a":true,"b":null}
+2026-02-09 19:31:37.925 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:31:37.925 [error] {"a":true,"b":null}
+2026-02-09 19:31:37.925 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:31:37.925 [error] {"a":true,"b":null}
+2026-02-09 19:31:37.925 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:31:37.925 [error] {"a":true,"b":null}
+2026-02-09 19:31:37.925 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:31:37.925 [error] {"a":true,"b":null}
+2026-02-09 19:31:37.925 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:31:37.925 [error] {"a":true,"b":null}
+2026-02-09 19:36:47.290 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:36:47.290 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":2071}]}}
+2026-02-09 19:37:00.735 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:37:00.735 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":2444}]}}
+2026-02-09 19:37:02.882 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:37:02.882 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":2488}]}}
+2026-02-09 19:37:13.275 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:37:13.275 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":2795}]}}
+2026-02-09 19:37:13.601 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:37:13.601 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":2807}]}}
+2026-02-09 19:37:14.458 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:37:14.458 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":2840}]}}
+2026-02-09 19:37:16.284 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:37:16.284 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":2894}]}}
+2026-02-09 19:37:16.610 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:37:16.610 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":2908}]}}
+2026-02-09 19:37:17.441 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:37:17.441 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":2934}]}}
+2026-02-09 19:37:17.938 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:37:17.938 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":2956}]}}
+2026-02-09 19:38:00.349 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:38:00.349 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":4011}]}}
+2026-02-09 19:38:04.812 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:38:04.812 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":4137}]}}
+2026-02-09 19:38:28.561 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:38:28.562 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":4562}]}}
+2026-02-09 19:38:29.019 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:38:29.019 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":4586}]}}
+2026-02-09 19:39:02.862 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:39:02.862 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":5465}]}}
+2026-02-09 19:39:03.828 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:39:03.828 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":5490}]}}
+2026-02-09 19:39:04.204 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:39:04.204 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":5514}]}}
+2026-02-09 19:39:24.748 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:39:24.748 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":6279}]}}
+2026-02-09 19:39:25.573 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:39:25.573 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":6306}]}}
+2026-02-09 19:39:26.036 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:39:26.036 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":6328}]}}
+2026-02-09 19:39:30.004 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:39:30.004 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":6437}]}}
+2026-02-09 19:39:40.340 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:39:40.340 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":6683}]}}
+2026-02-09 19:39:41.638 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:39:41.638 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":6692}]}}
+2026-02-09 19:39:43.166 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:39:43.166 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":6730}]}}
+2026-02-09 19:39:43.575 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:39:43.575 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":6739}]}}
+2026-02-09 19:39:44.949 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:39:44.949 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":6771}]}}
+2026-02-09 19:39:45.246 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:39:45.246 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":6776}]}}
+2026-02-09 19:39:46.295 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:39:46.295 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":6803}]}}
+2026-02-09 19:39:47.124 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:39:47.124 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":6835}]}}
+2026-02-09 19:40:21.605 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:40:21.605 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":7774}]}}
+2026-02-09 19:40:24.533 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:40:24.533 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":7788}]}}
+2026-02-09 19:40:48.567 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:40:48.567 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":8430}]}}
+2026-02-09 19:40:49.687 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:40:49.687 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":8450}]}}
+2026-02-09 19:41:06.751 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:41:06.751 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":8952}]}}
+2026-02-09 19:41:07.775 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:41:07.775 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":8970}]}}
+2026-02-09 19:41:44.847 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:41:44.847 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":9629}]}}
+2026-02-09 19:41:45.496 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:41:45.496 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":9654}]}}
+2026-02-09 19:41:47.001 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:41:47.001 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":9678}]}}
+2026-02-09 19:41:54.540 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:41:54.540 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":9950}]}}
+2026-02-09 19:41:55.079 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:41:55.079 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":9968}]}}
+2026-02-09 19:42:06.312 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:42:06.312 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":10337}]}}
+2026-02-09 19:42:07.064 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:42:07.064 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":10356}]}}
+2026-02-09 19:42:10.441 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:42:10.441 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":10466}]}}
+2026-02-09 19:42:11.158 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:42:11.158 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":10497}]}}
+2026-02-09 19:42:16.656 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:42:16.656 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":10684}]}}
+2026-02-09 19:42:33.433 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:42:33.433 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":11156}]}}
+2026-02-09 19:42:35.905 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:42:35.905 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":11243}]}}
+2026-02-09 19:43:36.957 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:43:36.957 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":12464}]}}
+2026-02-09 19:43:37.985 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:43:37.985 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":12481}]}}
+2026-02-09 19:44:21.103 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:44:21.103 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":13294}]}}
+2026-02-09 19:44:30.554 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:44:30.554 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":13491}]}}
+2026-02-09 19:44:51.587 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:44:51.587 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":13869}]}}
+2026-02-09 19:44:55.914 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:44:55.914 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":14035}]}}
+2026-02-09 19:44:57.077 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:44:57.077 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":14082}]}}
+2026-02-09 19:44:57.723 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-02-09 19:44:57.723 [error] {"a":false,"b":{"A":1,"z":{"i":-1,"end":0},"w":[{"id":14105}]}}

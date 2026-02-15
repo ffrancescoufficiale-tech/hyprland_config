@@ -1,0 +1,72 @@
+2026-01-19 16:50:59.070 [info] Extension host with pid 48514 started
+2026-01-19 16:50:59.071 [info] Skipping acquiring lock for /home/francesco/.config/Code/User/workspaceStorage/f9035677477f1f306afeab9d49c013be.
+2026-01-19 16:50:59.193 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-01-19 16:50:59.206 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-01-19 16:50:59.215 [info] ExtensionService#_doActivateExtension llvm-vs-code-extensions.vscode-clangd, startup: false, activationEvent: 'onLanguage:cpp'
+2026-01-19 16:50:59.271 [info] ExtensionService#_doActivateExtension ms-vscode.cpptools, startup: false, activationEvent: 'onLanguage:cpp'
+2026-01-19 16:50:59.550 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-01-19 16:50:59.565 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-01-19 16:50:59.712 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-01-19 16:50:59.753 [error] [llvm-vs-code-extensions.vscode-clangd] provider FAILED
+2026-01-19 16:50:59.753 [error] {"a":true,"b":null}
+2026-01-19 16:50:59.859 [info] Eager extensions activated
+2026-01-19 16:50:59.969 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-01-19 16:51:00.069 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-01-19 16:51:00.217 [info] ExtensionService#_doActivateExtension ms-vscode-remote.remote-containers, startup: false, activationEvent: 'onStartupFinished'
+2026-01-19 16:51:10.164 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'onLanguage:python', root cause: ms-python.debugpy
+2026-01-19 16:51:11.421 [info] ExtensionService#_doActivateExtension ms-python.vscode-pylance, startup: false, activationEvent: 'onLanguage:python'
+2026-01-19 16:51:13.413 [info] ExtensionService#_doActivateExtension ms-python.vscode-python-envs, startup: false, activationEvent: 'onLanguage:python'
+2026-01-19 16:51:14.187 [info] ExtensionService#_doActivateExtension ms-python.debugpy, startup: false, activationEvent: 'onLanguage:python'
+2026-01-19 16:51:15.145 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-01-19 16:51:18.540 [warning] DiagnosticCollection with name 'Pylance' does already exist.
+2026-01-19 16:51:18.542 [warning] DiagnosticCollection with name 'Pylance' does already exist.
+2026-01-19 16:52:24.138 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2026-01-19 17:12:25.050 [info] Extension host terminating: renderer closed the MessagePort
+2026-01-19 17:12:25.067 [error] TypeError: Cannot read properties of undefined (reading 'subscriptions')
+	at Object.X [as deactivate] (/home/francesco/.vscode/extensions/ms-python.vscode-python-envs-1.16.0-linux-x64/dist/extension.js:2:689273)
+	at kK.eb (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:11850)
+	at file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10000
+	at Array.map (<anonymous>)
+	at kK.$ (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:9988)
+	at kK.terminate (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10231)
+	at UM.terminate (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:122:914)
+	at _s (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:11135)
+	at MessagePortMain.<anonymous> (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:7610)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-01-19 17:12:25.074 [error] Error: Channel has been closed
+	at s (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:2569)
+	at Object.append (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:2666)
+	at Socket.<anonymous> (/home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0/out/bundle.js:44:37738)
+	at Socket.emit (node:events:519:28)
+	at addChunk (node:internal/streams/readable:561:12)
+	at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+	at Readable.push (node:internal/streams/readable:392:5)
+	at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+2026-01-19 17:12:25.075 [error] Error: Channel has been closed
+	at s (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:2569)
+	at Object.append (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:2666)
+	at Socket.<anonymous> (/home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0/out/bundle.js:44:37738)
+	at Socket.emit (node:events:519:28)
+	at addChunk (node:internal/streams/readable:561:12)
+	at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+	at Readable.push (node:internal/streams/readable:392:5)
+	at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+2026-01-19 17:12:25.076 [error] Error: Channel has been closed
+	at s (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:2569)
+	at Object.append (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:2666)
+	at Socket.<anonymous> (/home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0/out/bundle.js:44:37738)
+	at Socket.emit (node:events:519:28)
+	at addChunk (node:internal/streams/readable:561:12)
+	at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+	at Readable.push (node:internal/streams/readable:392:5)
+	at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+2026-01-19 17:12:25.086 [error] Error: Channel has been closed
+	at s (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:2569)
+	at Object.appendLine (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:2708)
+	at _4.logOutputMessage (/home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0/out/bundle.js:41:489)
+	at _4.error (/home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0/out/bundle.js:41:379)
+	at ChildProcess.<anonymous> (/home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0/out/bundle.js:44:39024)
+	at ChildProcess.emit (node:events:519:28)
+	at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+2026-01-19 17:12:25.089 [info] Extension host with pid 48514 exiting with code 0

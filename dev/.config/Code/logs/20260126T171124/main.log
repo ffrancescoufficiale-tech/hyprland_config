@@ -1,0 +1,6 @@
+2026-01-26 17:11:26.276 [info] update#setState idle
+2026-01-26 17:11:55.443 [info] update#setState checking for updates
+2026-01-26 17:11:56.514 [info] update#setState available for download
+2026-01-26 17:46:49.358 [info] Extension host with pid 6049 exited with code: 0, signal: unknown.
+2026-01-26 17:46:49.366 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 6083]: crashed with code 15 and reason 'killed'
+2026-01-26 19:08:14.787 [error] CodeWindow: renderer process gone (reason: clean-exit, code: <unknown>)

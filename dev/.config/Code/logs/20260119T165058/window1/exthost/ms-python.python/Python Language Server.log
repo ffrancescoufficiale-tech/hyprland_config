@@ -1,0 +1,42 @@
+2026-01-19 16:51:15.516 [info] Client: Pylance client (2025.10.4) started with python extension (2026.0.0)
+2026-01-19 16:51:16.076 [info] (49173): Server root directory: file:///home/francesco/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist
+2026-01-19 16:51:16.076 [info] (49173): Pylance language server 2025.10.4 (pyright version 1.1.407, commit 906e40aa) starting
+2026-01-19 16:51:16.078 [info] (49173): Starting service instance "codingCPP" for workspace "/home/francesco/Documents/codingCPP"
+2026-01-19 16:51:17.050 [info] (49173): Loading background bundle file:///home/francesco/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist/copilot-background.bundle.js into file:///home/francesco/Documents/codingCPP...
+2026-01-19 16:51:17.186 [info] (49173): FG(codingCPP): Setting environmentName for service "codingCPP": "3.13.7 (global)"
+2026-01-19 16:51:17.186 [info] (49173): FG(codingCPP): Setting pythonPath for service "codingCPP": "/sbin/python"
+2026-01-19 16:51:17.187 [info] (49173): FG(codingCPP): No include entries specified; assuming /home/francesco/Documents/codingCPP
+2026-01-19 16:51:17.187 [info] (49173): FG(codingCPP): Auto-excluding **/node_modules
+2026-01-19 16:51:17.187 [info] (49173): FG(codingCPP): Auto-excluding **/__pycache__
+2026-01-19 16:51:17.187 [info] (49173): FG(codingCPP): Auto-excluding **/.*
+2026-01-19 16:51:17.202 [info] (49173): FG(codingCPP): Assuming Python version 3.14.2.final.0
+2026-01-19 16:51:18.541 [info] (49173): BG(codingCPP): Loaded external background bundle file:///home/francesco/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist/copilot-background.bundle.js. 
+2026-01-19 16:51:18.541 [info] (49173): PQ(codingCPP): Priority queue background worker(2) root directory: file:///home/francesco/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist
+2026-01-19 16:51:18.541 [info] (49173): PQ(codingCPP): Priority queue background worker(2) started
+2026-01-19 16:51:18.541 [info] (49173): Settings have not changed. Skipping update.
+2026-01-19 16:51:18.674 [info] (49173): Starting Mcp server id:5849 ...
+2026-01-19 16:51:18.875 [info] (49173): IDX(codingCPP): Indexer background runner(3) root directory: file:///home/francesco/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist (index)
+2026-01-19 16:51:18.876 [info] (49173): IDX(codingCPP): Indexing(3) started
+2026-01-19 16:51:18.923 [info] (49173): FG(codingCPP): No source files found.
+2026-01-19 16:51:20.338 [info] (49173): Starting service instance "<default>" for workspace ""
+2026-01-19 16:51:20.339 [info] (49173): Loading background bundle file:///home/francesco/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist/copilot-background.bundle.js into ...
+2026-01-19 16:51:20.367 [info] (49173): FG(<default>): Setting environmentName for service "<default>": "3.13.7 (global)"
+2026-01-19 16:51:20.367 [info] (49173): FG(<default>): Setting pythonPath for service "<default>": "/sbin/python"
+2026-01-19 16:51:20.368 [info] (49173): FG(<default>): No include entries specified; assuming /<default workspace root>
+2026-01-19 16:51:20.368 [info] (49173): FG(<default>): Auto-excluding **/node_modules
+2026-01-19 16:51:20.368 [info] (49173): FG(<default>): Auto-excluding **/__pycache__
+2026-01-19 16:51:20.368 [info] (49173): FG(<default>): Auto-excluding **/.*
+2026-01-19 16:51:20.383 [info] (49173): FG(<default>): Assuming Python version 3.14.2.final.0
+2026-01-19 16:51:20.430 [error] (49173): FG(<default>): File or directory "/<default workspace root>" does not exist.
+2026-01-19 16:51:20.430 [info] (49173): FG(<default>): No source files found.
+2026-01-19 16:51:20.594 [info] (49173): IDX(codingCPP): scanned(3) 114 files over 1 exec env
+2026-01-19 16:51:20.688 [info] (49173): PQ(<default>): Priority queue background worker(5) root directory: file:///home/francesco/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist
+2026-01-19 16:51:20.688 [info] (49173): PQ(<default>): Priority queue background worker(5) started
+2026-01-19 16:51:20.828 [info] (49173): BG(<default>): Loaded external background bundle file:///home/francesco/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist/copilot-background.bundle.js. 
+2026-01-19 16:51:22.019 [info] (49173): IDX(codingCPP): indexed(3) 114 files over 1 exec env
+2026-01-19 16:51:22.042 [info] (49173): IDX(codingCPP): Indexing finished(3).
+2026-01-19 17:03:58.286 [info] (49173): IDX(codingCPP): Indexer background runner(6) root directory: file:///home/francesco/.vscode/extensions/ms-python.vscode-pylance-2025.10.4/dist (refresh)
+2026-01-19 17:03:58.286 [info] (49173): IDX(codingCPP): Indexing(6) started
+2026-01-19 17:03:58.503 [info] (49173): IDX(codingCPP): scanned(6) 139 files over 1 exec env
+2026-01-19 17:03:59.012 [info] (49173): IDX(codingCPP): indexed(6) 139 files over 1 exec env
+2026-01-19 17:03:59.027 [info] (49173): IDX(codingCPP): Indexing finished(6).

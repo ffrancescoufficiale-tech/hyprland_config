@@ -1,0 +1,51 @@
+2026-02-09 19:31:17.320 [info] Started local extension host with pid 11888.
+2026-02-09 19:31:17.568 [info] MCP Registry configured: https://api.mcp.github.com
+2026-02-09 19:31:17.737 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-02-09 19:31:21.640 [info] [perf] Render performance baseline is 12ms
+2026-02-09 19:31:21.955 [error] [Extension Host] (node:11888) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-02-09 19:31:26.369 [info] Auto updating outdated extensions. ms-azuretools.vscode-containers, ms-vscode-remote.remote-containers, ms-vscode.cmake-tools, ms-vscode.cpptools
+2026-02-09 19:36:47.290 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:37:00.735 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:37:02.882 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:37:13.275 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:37:14.458 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:37:16.284 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:37:17.442 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:38:00.349 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:38:04.812 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:38:28.562 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:39:02.862 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:39:04.204 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:39:24.748 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:39:26.036 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:39:30.004 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:39:40.340 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:39:41.638 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:39:43.166 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:39:44.949 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:39:46.295 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:40:21.606 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:40:24.534 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:40:48.567 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:40:49.687 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:41:06.751 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:41:07.776 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:41:44.847 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:41:47.002 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:41:54.541 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:42:06.224 [warning] [LM] No provider registered for vendor copilot
+2026-02-09 19:42:06.312 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:42:10.441 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:42:16.657 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:42:33.434 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:42:35.905 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:43:36.958 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:43:37.986 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:44:21.103 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:44:22.586 [warning] [LM] No provider registered for vendor copilot
+2026-02-09 19:44:30.554 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:44:51.588 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:44:55.915 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 19:44:57.078 [error] An unknown error occurred. Please consult the log for more details.
+2026-02-09 21:39:01.441 [warning] [LM] No provider registered for vendor copilot

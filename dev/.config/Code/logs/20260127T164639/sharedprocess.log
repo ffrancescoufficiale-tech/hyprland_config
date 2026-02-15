@@ -1,0 +1,10 @@
+2026-01-27 16:46:46.756 [info] Deleted marked for removal extension from disk llvm-vs-code-extensions.vscode-clangd /home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.2.0
+2026-01-27 16:46:47.238 [info] Deleted marked for removal extension from disk ms-azuretools.vscode-containers /home/francesco/.vscode/extensions/ms-azuretools.vscode-containers-2.3.0
+2026-01-27 16:46:47.240 [info] Deleted marked for removal extension from disk github.copilot-chat /home/francesco/.vscode/extensions/github.copilot-chat-0.36.1
+2026-01-27 17:47:12.900 [info] Getting Manifest... ms-vscode.cmake-tools
+2026-01-27 17:47:13.276 [info] Installing extension: ms-vscode.cmake-tools {"productVersion":{"version":"1.108.2","date":"2026-01-21T13:55:14.571Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/francesco/.vscode/extensions/extensions.json","path":"/home/francesco/.vscode/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-01-27 17:47:25.983 [info] Extension signature verification result for ms-vscode.cmake-tools: Success. Internal Code: 0. Executed: true. Duration: 3003ms.
+2026-01-27 17:47:26.118 [info] Extracted extension to file:///home/francesco/.vscode/extensions/ms-vscode.cmake-tools-1.22.26: ms-vscode.cmake-tools
+2026-01-27 17:47:26.175 [info] Renamed to /home/francesco/.vscode/extensions/ms-vscode.cmake-tools-1.22.26
+2026-01-27 17:47:26.221 [info] Marked extension as removed ms-vscode.cmake-tools-1.21.36
+2026-01-27 17:47:26.224 [info] Extension installed successfully: ms-vscode.cmake-tools vscode-userdata:/home/francesco/.vscode/extensions/extensions.json

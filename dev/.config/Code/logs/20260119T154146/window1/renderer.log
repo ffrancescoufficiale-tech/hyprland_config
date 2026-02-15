@@ -1,0 +1,6 @@
+2026-01-19 15:41:46.942 [info] Started local extension host with pid 15991.
+2026-01-19 15:41:47.235 [error] Ignoring clangd.onConfigChanged.forceEnable as clangd.onConfigChanged is "prompt"
+2026-01-19 15:41:47.477 [error] [Extension Host] (node:15991) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-01-19 15:41:47.481 [info] MCP Registry configured: https://api.mcp.github.com
+2026-01-19 15:41:47.522 [info] Settings Sync: Account status changed from uninitialized to unavailable

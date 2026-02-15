@@ -1,0 +1,35 @@
+2026-01-19 16:51:13.895 [info] Starting Python Locator /home/francesco/.vscode/extensions/ms-python.python-2026.0.0-linux-x64/python-env-tools/bin/pet server
+2026-01-19 16:51:14.937 [info] Discovered env: /bin/python
+2026-01-19 16:51:14.937 [info] Discovered env: /usr/bin/python
+2026-01-19 16:51:14.967 [info] Env ("/sbin/python") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python", prefix: "/usr", version: "3.13.7.final.0", is64_bit: true, symlinks: Some(["/sbin/python"]) } and reported as Some(GlobalPaths)
+2026-01-19 16:51:14.967 [info] Discovered env: /sbin/python
+2026-01-19 16:51:14.969 [info] Env ("/sbin/python") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python", prefix: "/usr", version: "3.13.7.final.0", is64_bit: true, symlinks: Some(["/sbin/python"]) } and reported as Some(GlobalPaths)
+2026-01-19 16:51:14.970 [info] Resolved Python Environment /sbin/python
+2026-01-19 16:51:14.992 [info] Env ("/sbin/python3") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python3", prefix: "/usr", version: "3.13.7.final.0", is64_bit: true, symlinks: Some(["/sbin/python3"]) } and reported as Some(GlobalPaths)
+2026-01-19 16:51:14.992 [info] Discovered env: /sbin/python3
+2026-01-19 16:51:14.994 [info] Env ("/sbin/python3.14") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python3.14", prefix: "/usr", version: "3.14.2.final.0", is64_bit: true, symlinks: Some(["/sbin/python3.14"]) } and reported as Some(GlobalPaths)
+2026-01-19 16:51:14.994 [info] Discovered env: /sbin/python3.14
+2026-01-19 16:51:15.090 [info] Env ("/usr/sbin/python") in Path resolved as ResolvedPythonEnv { executable: "/usr/sbin/python", prefix: "/usr", version: "3.13.7.final.0", is64_bit: true, symlinks: Some(["/usr/sbin/python"]) } and reported as Some(GlobalPaths)
+2026-01-19 16:51:15.090 [info] Discovered env: /usr/sbin/python
+2026-01-19 16:51:15.523 [info] Env ("/usr/sbin/python3") in Path resolved as ResolvedPythonEnv { executable: "/usr/sbin/python3", prefix: "/usr", version: "3.13.7.final.0", is64_bit: true, symlinks: Some(["/usr/sbin/python3"]) } and reported as Some(GlobalPaths)
+2026-01-19 16:51:15.523 [info] Discovered env: /usr/sbin/python3
+2026-01-19 16:51:15.523 [info] Env ("/usr/sbin/python3.14") in Path resolved as ResolvedPythonEnv { executable: "/usr/sbin/python3.14", prefix: "/usr", version: "3.14.2.final.0", is64_bit: true, symlinks: Some(["/usr/sbin/python3.14"]) } and reported as Some(GlobalPaths)
+2026-01-19 16:51:15.523 [info] Discovered env: /usr/sbin/python3.14
+2026-01-19 16:51:18.518 [info] Locator Conda took 4.456532263s
+2026-01-19 16:51:18.518 [info] Locator Homebrew took 75.906µs
+2026-01-19 16:51:18.518 [info] Locator LinuxGlobal took 808.450701ms
+2026-01-19 16:51:18.518 [info] Locator PipEnv took 20.71µs
+2026-01-19 16:51:18.518 [info] Locator Pixi took 17.453µs
+2026-01-19 16:51:18.518 [info] Locator Poetry took 246.401µs
+2026-01-19 16:51:18.518 [info] Locator PyEnv took 108.270511ms
+2026-01-19 16:51:18.518 [info] Locator Uv took 54.775µs
+2026-01-19 16:51:18.518 [info] Locator Venv took 18.846µs
+2026-01-19 16:51:18.518 [info] Locator VirtualEnv took 25.499µs
+2026-01-19 16:51:18.518 [info] Locator VirtualEnvWrapper took 25.148µs
+2026-01-19 16:51:18.518 [info] Locator GlobalVirtualEnvs took 133.324µs
+2026-01-19 16:51:18.518 [info] Locator Locators took 4.45666709s
+2026-01-19 16:51:18.518 [info] Locator Path took 1.331702932s
+2026-01-19 16:51:18.518 [info] Locator Workspaces took 669.139µs
+2026-01-19 16:51:18.518 [info] Refresh completed in 4456ms
+2026-01-19 16:52:24.094 [info] Env ("/sbin/python") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python", prefix: "/usr", version: "3.13.7.final.0", is64_bit: true, symlinks: Some(["/sbin/python"]) } and reported as Some(GlobalPaths)
+2026-01-19 16:52:24.094 [info] Resolved Python Environment /sbin/python

@@ -1,0 +1,14 @@
+2026-01-27 16:46:40.403 [info] update#setState idle
+2026-01-27 16:46:43.195 [error] #1: https://update.code.visualstudio.com/api/update/linux-x64/stable/94e8ae2b28cb5cc932b86e1070569c4463565c37 - error undefined net::ERR_INTERNET_DISCONNECTED
+2026-01-27 16:46:43.195 [error] update#isLatestVersion(): failed to check for updates
+2026-01-27 16:46:43.196 [error] Error: net::ERR_INTERNET_DISCONNECTED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:124732)
+    at SimpleURLLoaderWrapper.emit (node:events:519:28)
+2026-01-27 16:47:10.402 [info] update#setState checking for updates
+2026-01-27 16:47:10.459 [error] #2: https://update.code.visualstudio.com/api/update/linux-x64/stable/94e8ae2b28cb5cc932b86e1070569c4463565c37?bg=true - error undefined net::ERR_INTERNET_DISCONNECTED
+2026-01-27 16:47:10.460 [error] Error: net::ERR_INTERNET_DISCONNECTED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:124732)
+    at SimpleURLLoaderWrapper.emit (node:events:519:28)
+2026-01-27 16:47:10.460 [info] update#setState idle
+2026-01-27 17:47:10.812 [info] update#setState checking for updates
+2026-01-27 17:47:11.156 [info] update#setState available for download

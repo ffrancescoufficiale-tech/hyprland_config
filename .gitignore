@@ -1,0 +1,6 @@
+.cache/
+node_modules/
+**/Code/CachedExtensionVSIXs/
+**/Code/CachedData/
+**/Code/Cache/
+**/Code/User/History/

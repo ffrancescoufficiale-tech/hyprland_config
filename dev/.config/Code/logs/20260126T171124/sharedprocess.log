@@ -1,0 +1,21 @@
+2026-01-26 17:11:33.271 [info] Getting Manifest... github.copilot-chat
+2026-01-26 17:11:33.271 [info] Getting Manifest... llvm-vs-code-extensions.vscode-clangd
+2026-01-26 17:11:33.271 [info] Getting Manifest... ms-azuretools.vscode-containers
+2026-01-26 17:11:33.612 [info] Installing extension: ms-azuretools.vscode-containers {"productVersion":{"version":"1.108.0","date":"2026-01-08T13:53:10.781Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/francesco/.vscode/extensions/extensions.json","path":"/home/francesco/.vscode/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-01-26 17:11:33.629 [info] Installing extension: llvm-vs-code-extensions.vscode-clangd {"productVersion":{"version":"1.108.0","date":"2026-01-08T13:53:10.781Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/francesco/.vscode/extensions/extensions.json","path":"/home/francesco/.vscode/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-01-26 17:11:33.637 [info] Installing extension: github.copilot-chat {"productVersion":{"version":"1.108.0","date":"2026-01-08T13:53:10.781Z"},"pinned":false,"operation":3,"isApplicationScoped":true,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/francesco/.vscode/extensions/extensions.json","path":"/home/francesco/.vscode/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-01-26 17:12:12.861 [info] Extension signature verification result for github.copilot-chat: Success. Internal Code: 0. Executed: true. Duration: 15842ms.
+2026-01-26 17:12:13.091 [info] Extracted extension to file:///home/francesco/.vscode/extensions/github.copilot-chat-0.36.2: github.copilot-chat
+2026-01-26 17:12:13.206 [info] Renamed to /home/francesco/.vscode/extensions/github.copilot-chat-0.36.2
+2026-01-26 17:12:13.296 [info] Marked extension as removed github.copilot-chat-0.36.1
+2026-01-26 17:12:13.300 [info] Extension installed successfully: github.copilot-chat vscode-userdata:/home/francesco/.vscode/extensions/extensions.json
+2026-01-26 17:12:14.592 [info] Extension signature verification result for llvm-vs-code-extensions.vscode-clangd: Success. Internal Code: 0. Executed: true. Duration: 33329ms.
+2026-01-26 17:12:14.606 [info] Extracted extension to file:///home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.4.0: llvm-vs-code-extensions.vscode-clangd
+2026-01-26 17:12:14.787 [info] Renamed to /home/francesco/.vscode/extensions/llvm-vs-code-extensions.vscode-clangd-0.4.0
+2026-01-26 17:12:14.932 [info] Marked extension as removed llvm-vs-code-extensions.vscode-clangd-0.2.0
+2026-01-26 17:12:14.940 [info] Extension installed successfully: llvm-vs-code-extensions.vscode-clangd vscode-userdata:/home/francesco/.vscode/extensions/extensions.json
+2026-01-26 17:12:17.968 [info] Extension signature verification result for ms-azuretools.vscode-containers: Success. Internal Code: 0. Executed: true. Duration: 36360ms.
+2026-01-26 17:12:18.016 [info] Extracted extension to file:///home/francesco/.vscode/extensions/ms-azuretools.vscode-containers-2.4.0: ms-azuretools.vscode-containers
+2026-01-26 17:12:18.319 [info] Renamed to /home/francesco/.vscode/extensions/ms-azuretools.vscode-containers-2.4.0
+2026-01-26 17:12:18.463 [info] Marked extension as removed ms-azuretools.vscode-containers-2.3.0
+2026-01-26 17:12:18.467 [info] Extension installed successfully: ms-azuretools.vscode-containers vscode-userdata:/home/francesco/.vscode/extensions/extensions.json
